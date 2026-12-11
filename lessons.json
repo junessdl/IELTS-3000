@@ -1,0 +1,2122 @@
+[
+  {
+    "number": 1,
+    "title": "Community Garden",
+    "passage": "In a crowded district, an empty space beside a school had been ignored for years. It was full of litter, and few people thought it could be useful. When the land became available for a community activity, a group of neighbours decided to start a garden project. One neighbour organised the first meeting, where the group had to decide how to use the land. Their aim was to improve the local environment and create a place where residents could work together. At the first meeting, people discussed what the space should become. They chose a community garden because it could provide food, learning opportunities, and a welcoming place for everyone. Each volunteer began by measuring the space and drawing a simple plan. They marked beds for each vegetable and herb, then prepared the soil by removing stones and mixing in natural material. Local shops lent a basic tool, while residents brought a seed variety from home. The work was shared fairly: elderly neighbours showed the group how to plant carefully, and young volunteers carried soil and filled watering cans. People with gardening experience explained which plants grow well in the area. Even those who had never gardened before could take part. To keep the garden healthy, the group made a weekly schedule. A different pair of neighbours checks the beds and waters the plants regularly. Members share each task, so no one has to do too much. They also leave notes about what needs attention. During the first month, some seeds did not grow, and a few plants became weak. Instead of giving up, the group asked experienced gardeners for advice and changed how they planted. This early problem taught everyone that a successful project needs patience as well as effort.\n\nused the garden to discuss food, climate, and the environment. Families began visiting after school, and neighbours who had barely spoken before started working side by side. The garden was no longer just a piece of land; it had become a shared meeting place. The group also found practical ways to use resources. They collect rainwater from the school roof and store it in a large container. Food scraps from nearby homes become compost, which improves the soil and helps it produce fresh, nutritious food. These changes reduce waste and lower the amount of tap water the garden needs. At harvest time, families take some vegetables home, while volunteers donate extra produce to a local centre. The centre uses it to prepare meals for people who need support. One challenge is summer heat: the temperature can rise quickly, and some plants need shade to stay healthy. The group built a simple cover from reused materials to protect them from strong sun. When water is scarce, members follow the schedule carefully and use collected rainwater first. Gardening also has a cost: tools, containers, and replacement seeds must be paid for. To save money, residents repair old equipment, exchange seeds, and ask local businesses for small donations. They sell a few extra vegetables at a weekend market, but the main purpose is to share food, not to make a profit. After several months, the result is clear. The once-empty space is full of vegetables, herbs, and people. The garden provides fresh food, gives children a chance to learn outside the classroom, and helps residents feel connected. It also shows that a small project can bring a lasting benefit when people plan together and share responsibility. The volunteers hope to invite more neighbours next year and add a few new beds. Their experience proves that improving a community does not always require a large budget; it can begin with an available space, a useful idea, and people willing to work together.",
+    "wordCount": 619,
+    "vocabulary": [
+      {
+        "word": "community",
+        "meaning": "ຊຸມຊົນ"
+      },
+      {
+        "word": "garden",
+        "meaning": "ສວນ"
+      },
+      {
+        "word": "volunteer",
+        "meaning": "ອາສາສະໝັກ"
+      },
+      {
+        "word": "neighbour",
+        "meaning": "ເພື່ອນບ້ານ"
+      },
+      {
+        "word": "project",
+        "meaning": "ໂຄງການ"
+      },
+      {
+        "word": "improve",
+        "meaning": "ປັບປຸງ"
+      },
+      {
+        "word": "environment",
+        "meaning": "ສິ່ງແວດລ້ອມ"
+      },
+      {
+        "word": "available",
+        "meaning": "ມີໃຫ້ໃຊ້"
+      },
+      {
+        "word": "empty",
+        "meaning": "ຫວ່າງເປົ່າ"
+      },
+      {
+        "word": "space",
+        "meaning": "ພື້ນທີ່"
+      },
+      {
+        "word": "decide",
+        "meaning": "ຕັດສິນໃຈ"
+      },
+      {
+        "word": "plant",
+        "meaning": "ປູກ"
+      },
+      {
+        "word": "vegetable",
+        "meaning": "ຜັກ"
+      },
+      {
+        "word": "herb",
+        "meaning": "ສະໝຸນໄພ"
+      },
+      {
+        "word": "soil",
+        "meaning": "ດິນ"
+      },
+      {
+        "word": "prepare",
+        "meaning": "ກະກຽມ"
+      },
+      {
+        "word": "tool",
+        "meaning": "ເຄື່ອງມື"
+      },
+      {
+        "word": "seed",
+        "meaning": "ແກ່ນພືດ"
+      },
+      {
+        "word": "water",
+        "meaning": "ຫົດນ້ຳ"
+      },
+      {
+        "word": "regularly",
+        "meaning": "ເປັນປະຈຳ"
+      },
+      {
+        "word": "schedule",
+        "meaning": "ຕາຕະລາງ"
+      },
+      {
+        "word": "share",
+        "meaning": "ແບ່ງປັນ"
+      },
+      {
+        "word": "task",
+        "meaning": "ວຽກ"
+      },
+      {
+        "word": "elderly",
+        "meaning": "ຜູ້ສູງອາຍຸ"
+      },
+      {
+        "word": "young",
+        "meaning": "ໜຸ່ມ\u0000ສາວ"
+      },
+      {
+        "word": "skill",
+        "meaning": "ທັກສະ"
+      },
+      {
+        "word": "teach",
+        "meaning": "ສອນ"
+      },
+      {
+        "word": "learn",
+        "meaning": "ຮຽນຮູ້"
+      },
+      {
+        "word": "healthy",
+        "meaning": "ມີສຸຂະພາບດີ"
+      },
+      {
+        "word": "fresh",
+        "meaning": "ສົດ"
+      },
+      {
+        "word": "produce",
+        "meaning": "ຜະລິດ\u0000ຜົນຜະລິດ"
+      },
+      {
+        "word": "reduce",
+        "meaning": "ຫຼຸດຜ່ອນ"
+      },
+      {
+        "word": "waste",
+        "meaning": "ຂີ້ເຫຍື້ອ"
+      },
+      {
+        "word": "compost",
+        "meaning": "ປຸ໋ຍໝັກ"
+      },
+      {
+        "word": "collect",
+        "meaning": "ເກັບຮວບຮວມ"
+      },
+      {
+        "word": "rainwater",
+        "meaning": "ນ້ຳຝົນ"
+      },
+      {
+        "word": "container",
+        "meaning": "ພາຊະນະ"
+      },
+      {
+        "word": "harvest",
+        "meaning": "ເກັບກ່ຽວ"
+      },
+      {
+        "word": "donate",
+        "meaning": "ບໍລິຈາກ"
+      },
+      {
+        "word": "local",
+        "meaning": "ທ້ອງຖິ່ນ"
+      },
+      {
+        "word": "market",
+        "meaning": "ຕະຫຼາດ"
+      },
+      {
+        "word": "cost",
+        "meaning": "ລາຄາ\u0000ຄ່າໃຊ້ຈ່າຍ"
+      },
+      {
+        "word": "save",
+        "meaning": "ປະຫຍັດ"
+      },
+      {
+        "word": "nutritious",
+        "meaning": "ມີຄຸນຄ່າທາງໂພຊະນາການ"
+      },
+      {
+        "word": "challenge",
+        "meaning": "ຄວາມທ້າທາຍ"
+      },
+      {
+        "word": "temperature",
+        "meaning": "ອຸນຫະພູມ"
+      },
+      {
+        "word": "shade",
+        "meaning": "ຮົ່ມ"
+      },
+      {
+        "word": "protect",
+        "meaning": "ປົກປ້ອງ"
+      },
+      {
+        "word": "result",
+        "meaning": "ຜົນລັບ"
+      },
+      {
+        "word": "benefit",
+        "meaning": "ປະໂຫຍດ"
+      }
+    ],
+    "questions": "ຄຳຖາມຄວາມເຂົ້າໃຈ\n1. What were the three aims of the community garden?\n________________________________________________________________________________\n________________________________________________________________________________\n2. How did the volunteers divide the work between different age groups?\n________________________________________________________________________________\n________________________________________________________________________________\n3. What did the group do when some seeds failed to grow?\n________________________________________________________________________________\n________________________________________________________________________________\n4. Give two ways the garden reuses resources.\n________________________________________________________________________________\n________________________________________________________________________________\n5. How does the garden help people besides providing food?\n________________________________________________________________________________\n________________________________________________________________________________\n6. What does the group do to manage high temperatures and water shortages?\n________________________________________________________________________________\n________________________________________________________________________________\n7. Why do residents sell some vegetables at the weekend market?\n________________________________________________________________________________\n________________________________________________________________________________\nIELTS English | Lesson 1 of 60 4 / 7",
+    "grammar": "ອະທິບາຍຫຼັກໄວຍາກອນຢ່າງລະອຽດ\nປັດຈຸບັນທຳມະດາ\nໃຊ້ກັບຂໍ້ເທັດຈິງ ນິໄສ ຫຼືການກະທຳທີ່ເຮັດຊ້ຳ ແລະຕາຕະລາງທີ່ກຳນົດໄວ້ ໃນເລື່ອງນີ້ ການຫົດນ້ຳທຸກອາທິດເປັນການກະທຳຊ້ຳ\nການທີ່ສວນຜະລິດອາຫານເປັນຂໍ້ເທັດຈິງ\nPositive: I/you/we/they + base verb; he/she/it + verb-s or -es.\nNegative: subject + do/does not + base verb.\nQuestion: Do/Does + subject + base verb?\nຖ້າປະທານເປັນຄົນດຽວໃນບຸກຄົນທີສາມ ໃຫ້ປ່ຽນຮູບຄຳກິລິຍາຕາມກົດນີ້\nMost verbs: add -s (work → works). Endings -ch, -sh, -ss, -x, -o: add -es (watch → watches; go →\ngoes). Consonant + y: change y to -ies (study → studies).\nເມື່ອມີຄຳຊ່ວຍສ້າງປະຕິເສດ ຫຼືຄຳຖາມ ຄຳກິລິຍາຫຼັກຕ້ອງໃຊ້ຮູບພື້ນຖານ ຢ່າເພີ່ມຄຳລົງທ້າຍຊ້ຳອີກ ສ່ວນຄຳກິລິຍາທີ່ໝາຍເຖິງ ແມ່ນຢູ່ເປັນ\nມີຮູບແຍກຕາມປະທານ ແລະບໍ່ໃຊ້ຄຳຊ່ວຍ\nAfter do/does: use the base verb (Does it grow? / It does not grow).\nBe verb forms: I am; he/she/it is; you/we/they are.\nExamples: The garden produces fresh food. / Volunteers do not waste water. / Does each volunteer\ncheck the plants? / The soil is healthy. / Is the soil healthy?\nCommon mistakes: She water plants. → She waters plants. / Does the garden produces food? → Does\nthe garden produce food? / They doesn’t water. → They don’t water.\nຄຳບອກຄວາມຖີ່\nຄຳບອກຄວາມຖີ່ໃຊ້ບອກວ່າເຫດການເກີດຫຼາຍຫຼືໜ້ອຍປານໃດ ລຳດັບຂ້າງລຸ່ມນີ້ແມ່ນຈາກເຮັດປະຈຳຫຼາຍ ໄປຫາເຮັດປະຈຳໜ້ອຍ\nalways (ສະເໝີ) → usually (ປົກກະຕິ) → often (ເລື້ອຍໆ) → sometimes (ບາງຄັ້ງ) → rarely (ບໍ່ຄ່ອຍ) → never\n(ບໍ່ເຄີຍ)\nຖ້າປະໂຫຍກມີກິລິຍາຫຼັກໂຕດຽວ ໃຫ້ວາງຄຳບອກຄວາມຖີ່ໄວ້ກ່ອນຄຳນັ້ນ ຖ້າປະໂຫຍກໃຊ້ຄຳກິລິຍາ ແມ່ນຢູ່ເປັນ ໃຫ້ວາງຫຼັງຄຳກິລິຍານັ້ນ\nຖ້າມີຄຳຊ່ວຍ ໃຫ້ວາງຫຼັງຄຳຊ່ວຍໂຕທຳອິດ\nBefore main verb: They regularly water the plants.\nAfter be: The garden is usually busy.\nAfter the first auxiliary: They have often shared tools.\nວະລີບອກເວລາເຊັ່ນ   ຫຼື   ມັກຢູ່ທ້າຍປະໂຫຍກ ໃຊ້   ເມື່ອຖາມວ່າເຮັດເລື້ອຍປານໃດ\nExamples: They meet every Saturday. / How often do they water the plants?\nຄຳເຊື່ອມເຫດຜົນ ແລະຄວາມຂັດແຍ້ງ\nໃຊ້ຄຳເຊື່ອມທີ່ໝາຍເຖິງ ເພາະວ່າ ເພື່ອນຳໜ້າເຫດຜົນ ຫຼັງຄຳເຊື່ອມນີ້ ຕ້ອງມີປະໂຫຍກທີ່ບອກວ່າໃຜເຮັດຫຍັງ ຖ້າວາງສ່ວນເຫດຜົນໄວ້ຕົ້ນ ໃຫ້ໃສ່\nກ່ອນປະໂຫຍກຫຼັກ\nReason after the main idea: Families save money because they grow vegetables.\nReason first: Because they grow vegetables, families save money.\nຄຳເຊື່ອມທີ່ໝາຍເຖິງ ເຖິງແມ່ນວ່າ ໃຊ້ເຊື່ອມສອງແນວຄິດທີ່ຂັດກັນ ຖ້າສ່ວນທີ່ຂັດແຍ້ງຢູ່ຕົ້ນປະໂຫຍກ ໃຫ້ໃສ່  ຫຼັງສ່ວນນັ້ນ\nຖ້າຢູ່ຫຼັງປະໂຫຍກຫຼັກ ບໍ່ຕ້ອງໃສ່\nAlthough first: Although summer is hot, the plants grow well.\nAlthough second: The plants grow well although summer is hot.\nຢ່າໃຊ້ຄຳທີ່ໝາຍເຖິງ ເຖິງແມ່ນວ່າ ຄູ່ກັບຄຳທີ່ໝາຍເຖິງ ແຕ່ ໃນໂຄງສ້າງດຽວ ໃຫ້ເລືອກໃຊ້ພຽງຄຳດຽວ ອີກຈຸດທີ່ຄວນຈື່ ຮູບ ເພາະວ່າ\nຕາມດ້ວຍປະໂຫຍກ ແຕ່ຮູບ ເນື່ອງຈາກ ຕາມດ້ວຍຄຳນາມ ຫຼືກຸ່ມຄຳນາມ\nCorrect: Although it was hot, the plants grew. / It was hot, but the plants grew.\nbecause + clause: because the weather was hot\nbecause of + noun: because of the heat\nIELTS English | Lesson 1 of 60 5 / 7",
+    "exercises": "ແບບຝຶກຫັດ\nເຕີມຄຳສັບ\nWord bank: available • compost • harvest • regularly • schedule • share • shade • soil •\nvolunteers • waste\nThe neighbours meet every Saturday according to a watering __________.\nThe empty space became __________ for the garden project.\nThe group uses food scraps to make __________.\nThey check the plants __________.\nThe garden needs good __________ to grow vegetables.\nThe cloth __________ protects plants from the hot sun.\nThe __________ collect rainwater in large containers.\nThey try to reduce water __________.\nAt the end of the season, they __________ the vegetables.\nNeighbours __________ tools and divide the work.\nລຽງຄຳໃຫ້ເປັນປະໂຫຍກ\n1. regularly / the plants / volunteers / water\n________________________________________________________________________________\n2. fresh vegetables / the garden / produces\n________________________________________________________________________________\n3. because / families / money / they / save / grow food\n________________________________________________________________________________\n4. although / hot / the weather / is / the plants / grow\n________________________________________________________________________________\n5. tools / neighbours / often / share\n________________________________________________________________________________\nແປພາສາລາວເປັນອັງກິດ\nອາສາສະໝັກຫົດນ້ຳຕົ້ນໄມ້ເປັນປະຈຳ\nເພື່ອນບ້ານແບ່ງປັນເຄື່ອງມື ແລະທັກສະ\nສວນຜະລິດຜັກສົດ ເພາະວ່າດິນດີ\nເຖິງແມ່ນວ່າອາກາດຮ້ອນ ຕົ້ນພືດກໍເຕີບໂຕດີ\nໂຄງການນີ້ຊ່ວຍຫຼຸດຂີ້ເຫຍື້ອ ແລະປະຢັດເງິນ\nIELTS English | Lesson 1 of 60 6 / 7",
+    "answers": "ຄຳຕອບ\nReading check\n1. They wanted to improve the environment, provide food and learning, and create a shared\nwelcoming place.\n2. Older neighbours shared gardening knowledge; young volunteers carried soil and helped\nwith physical tasks.\n3. They asked experienced gardeners for advice and changed their planting method.\n4. They collect roof rainwater and turn food scraps into compost.\n5. It helps people learn skills, meet neighbours, and feel connected.\n6. They use shade and collected rainwater, following the watering schedule.\n7. They sell a few extra vegetables to help cover costs; sharing remains the main purpose.\nA. Fill in the blanks\n1. schedule; 2. available; 3. compost; 4. regularly; 5. soil; 6. shade; 7. volunteers; 8. waste; 9.\nharvest; 10. share\nB. Put the words in order\n1. Volunteers water the plants regularly.\n2. The garden produces fresh vegetables.\n3. Families save money because they grow food.\n4. Although the weather is hot, the plants grow.\n5. Neighbours often share tools.\nC. Sample translations\n1. Volunteers water the plants regularly.\n2. The neighbours share tools and skills.\n3. The garden produces fresh vegetables because the soil is good.\n4. Although the weather is hot, the plants grow well.\n5. This project helps reduce waste and save money.\nໝາຍ  ເມື່ອຈື່ຄຳສັບໄດ້  ຄຳຂຶ້ນໄປ ຖ້າຍັງບໍ່ຮອດ ໃຫ້ທົບທວນອີກຮອບກ່ອນໄປບົດຕໍ່ໄປ\nIELTS English | Lesson 1 of 60 7 / 7"
+  },
+  {
+    "number": 2,
+    "title": "Learning Beyond the Classroom",
+    "passage": "When the principal asked whether the school could make science more practical, teacher Ms. Vong proposed a project about water. Students often learned facts from a textbook but had few chances to test ideas or conduct research. The school also wanted to understand why its monthly water bill had increased. A group of twenty students from different classes agreed to investigate. Their goal was not simply to find someone to blame; they wanted reliable information and a useful plan. They began in the library, where they studied lessons about water use and selected several resources. Ms. Vong showed them how to distinguish evidence from an unsupported opinion. Each group wrote a research question, such as whether a leaking tap could waste more water than pupils expected. The students discussed how to answer their questions and chose a method that they could repeat. They made a plan for observing taps, recording the time each one remained open, and comparing the results across buildings. Before beginning, they practised using measuring containers and checked that everyone understood the instructions. A curious student asked whether the school garden should also be included. The class decided to record that use separately, so that the comparison would be fair. This careful preparation took longer than the students expected, but it helped them focus on a clear goal. It also gave quieter students a chance to contribute without needing to speak in front of the whole class. Each person received a responsibility, and the groups agreed to cooperate rather than compete. The project turned a familiar school problem into an opportunity to learn independently and creatively. Before the project began, the students also agreed to protect the privacy of anyone they interviewed. They would report what the caretaker said without naming individual staff members. Ms. Vong explained that ethical research respects people as well as facts. Each team kept a copy of its notes in the library, so another group could review the information later.\n\nDuring the first week, the students observed the school before lessons and during lunch. One team checked taps; another measured water used for cleaning; a third interviewed the caretaker. They recorded their information in a shared table and reviewed it at the end of each day. The first results seemed strange: one building appeared to use much more water, even though it had fewer pupils. Instead of accepting the result, the students checked their method. They discovered that one group had measured for ten minutes while another had measured for fifteen. This mistake made the comparison unfair. The teacher asked them to explain how they would correct it. They repeated the experiment using the same time period, checked the equipment and corrected the record. Their progress became clearer when they compared the new figures with the original information. The students found that several taps continued to drip after being closed. A maintenance worker repaired them, while pupils made signs reminding everyone to close taps fully. The final report included examples, charts and a short explanation of the method. During the presentation, students answered questions from teachers and families. They explained both what they had discovered and what they still did not know. The school adopted two suggestions and agreed to monitor its use each month. The students felt proud, but the most important success was the skill they had gained: careful observation, clear communication and learning from an error. They later used the same approach in another subject, showing that a good investigation can improve knowledge well beyond one science lesson. At the end of the month, the principal asked the students to recommend how the school could continue the project. They suggested checking the repaired taps once a week and comparing bills each term. The caretaker welcomed the plan because it would help identify small problems before they became expensive repairs. Students also asked to share the findings with younger classes.",
+    "wordCount": 650,
+    "vocabulary": [
+      {
+        "word": "education",
+        "meaning": "ການສຶກສາ"
+      },
+      {
+        "word": "student",
+        "meaning": "ນັກຮຽນ"
+      },
+      {
+        "word": "teacher",
+        "meaning": "ຄູ"
+      },
+      {
+        "word": "classroom",
+        "meaning": "ຫ້ອງຮຽນ"
+      },
+      {
+        "word": "subject",
+        "meaning": "ວິຊາ"
+      },
+      {
+        "word": "lesson",
+        "meaning": "ບົດຮຽນ"
+      },
+      {
+        "word": "knowledge",
+        "meaning": "ຄວາມຮູ້"
+      },
+      {
+        "word": "skill",
+        "meaning": "ທັກສະ"
+      },
+      {
+        "word": "study",
+        "meaning": "ຮຽນ"
+      },
+      {
+        "word": "practice",
+        "meaning": "ຝຶກຝົນ"
+      },
+      {
+        "word": "question",
+        "meaning": "ຄຳຖາມ"
+      },
+      {
+        "word": "answer",
+        "meaning": "ຄຳຕອບ"
+      },
+      {
+        "word": "explain",
+        "meaning": "ອະທິບາຍ"
+      },
+      {
+        "word": "understand",
+        "meaning": "ເຂົ້າໃຈ"
+      },
+      {
+        "word": "remember",
+        "meaning": "ຈື່ຈຳ"
+      },
+      {
+        "word": "review",
+        "meaning": "ທົບທວນ"
+      },
+      {
+        "word": "research",
+        "meaning": "ຄົ້ນຄວ້າ"
+      },
+      {
+        "word": "information",
+        "meaning": "ຂໍ້ມູນ"
+      },
+      {
+        "word": "library",
+        "meaning": "ຫ້ອງສະໝຸດ"
+      },
+      {
+        "word": "resource",
+        "meaning": "ແຫຼ່ງຂໍ້ມູນ"
+      },
+      {
+        "word": "experiment",
+        "meaning": "ການທົດລອງ"
+      },
+      {
+        "word": "observe",
+        "meaning": "ສັງເກດ"
+      },
+      {
+        "word": "record",
+        "meaning": "ບັນທຶກ"
+      },
+      {
+        "word": "result",
+        "meaning": "ຜົນລັບ"
+      },
+      {
+        "word": "compare",
+        "meaning": "ປຽບທຽບ"
+      },
+      {
+        "word": "project",
+        "meaning": "ໂຄງການ"
+      },
+      {
+        "word": "group",
+        "meaning": "ກຸ່ມ"
+      },
+      {
+        "word": "discuss",
+        "meaning": "ສົນທະນາ"
+      },
+      {
+        "word": "opinion",
+        "meaning": "ຄວາມຄິດເຫັນ"
+      },
+      {
+        "word": "reason",
+        "meaning": "ເຫດຜົນ"
+      },
+      {
+        "word": "example",
+        "meaning": "ຕົວຢ່າງ"
+      },
+      {
+        "word": "mistake",
+        "meaning": "ຄວາມຜິດພາດ"
+      },
+      {
+        "word": "correct",
+        "meaning": "ແກ້ໄຂ"
+      },
+      {
+        "word": "improve",
+        "meaning": "ປັບປຸງ"
+      },
+      {
+        "word": "progress",
+        "meaning": "ຄວາມກ້າວໜ້າ"
+      },
+      {
+        "word": "goal",
+        "meaning": "ເປົ້າໝາຍ"
+      },
+      {
+        "word": "plan",
+        "meaning": "ແຜນການ"
+      },
+      {
+        "word": "method",
+        "meaning": "ວິທີການ"
+      },
+      {
+        "word": "focus",
+        "meaning": "ຕັ້ງໃຈ"
+      },
+      {
+        "word": "attention",
+        "meaning": "ຄວາມໃສ່ໃຈ"
+      },
+      {
+        "word": "concentrate",
+        "meaning": "ຈົດຈໍ່"
+      },
+      {
+        "word": "memory",
+        "meaning": "ຄວາມຈຳ"
+      },
+      {
+        "word": "creative",
+        "meaning": "ສ້າງສັນ"
+      },
+      {
+        "word": "curious",
+        "meaning": "ຢາກຮູ້"
+      },
+      {
+        "word": "independent",
+        "meaning": "ເປັນເອກະລາດ"
+      },
+      {
+        "word": "cooperate",
+        "meaning": "ຮ່ວມມື"
+      },
+      {
+        "word": "challenge",
+        "meaning": "ຄວາມທ້າທາຍ"
+      },
+      {
+        "word": "success",
+        "meaning": "ຄວາມສຳເລັດ"
+      },
+      {
+        "word": "opportunity",
+        "meaning": "ໂອກາດ"
+      },
+      {
+        "word": "future",
+        "meaning": "ອະນາຄົດ"
+      }
+    ],
+    "questions": "ຄຳຖາມຄວາມເຂົ້າໃຈ\nAnswer in complete sentences. Use information from both parts of the reading.\n1. What problem or need led to this project?\n________________________________________________________________________________\n2. What steps did the people take to respond?\n________________________________________________________________________________\n3. What difficulty did they face, and how did they handle it?\n________________________________________________________________________________\n4. Name two benefits described in the passage.\n________________________________________________________________________________\n5. What lesson can another community learn from this experience?\n________________________________________________________________________________\n6. What specific evidence or example supports this lesson?\n________________________________________________________________________________\n7. What should the group do next to continue or improve its work?\n________________________________________________________________________________\nIELTS English | Lessons 1-10 of 60 11",
+    "grammar": "ອະທິບາຍຫຼັກໄວຍາກອນຢ່າງລະອຽດ\nPast simple\nໃຊ້ກັບເຫດການທີ່ເກີດແລະຈົບແລ້ວໃນອະດີດ. ຄຳກິລິຍາປົກກະຕິເພີ່ມ -ed; ຄຳບໍ່ປົກກະຕິຕ້ອງຈື່ຮູບ. ຄຳຖາມໃຊ້ did +\nປະທານ + ຮູບພື້ນຖານ. Example: The students recorded the results. / Did they find a mistake?\nPresent perfect\nຮູບ have/has + past participle ເນັ້ນປະສົບການ ຫຼືຜົນທີ່ຍັງສຳຄັນໃນປັດຈຸບັນ. Example: The class has\nimproved its research skills.\nbecause / so\nbecause ນຳໜ້າເຫດຜົນ; so ນຳໜ້າຜົນທີ່ເກີດ. Example: They checked the equipment because the\nfigures seemed wrong. / The figures seemed wrong, so they checked the equipment.\nIELTS English | Lessons 1-10 of 60 12",
+    "exercises": "ແບບຝຶກຫັດ\nA. ເຕີມຄຳສັບ\nWord bank: lesson • student • study • classroom • education • knowledge • practice • teacher •\nsubject • skill\n1. Our school gives every child access to good ______.\n2. Each ______ should ask when something is unclear.\n3. The ______ explained how to use the equipment.\n4. We held the meeting in the science ______.\n5. Geography is a useful ______ to study.\n6. Today’s ______ begins with a short reading.\n7. Books can give us new ______ about the world.\n8. Speaking another language is a valuable ______.\n9. I ______ in the library after class.\n10. Regular ______ helps learners remember new words.\nB. ລຽງຄຳໃຫ້ເປັນປະໂຫຍກ\n1. the results / carefully / students / recorded\n_______________________________________________\n2. a new method / the teacher / explained\n_______________________________________________\n3. the information / groups / compared\n_______________________________________________\n4. because / they wanted evidence / the students / researched\n_______________________________________________\n5. the class / a mistake / corrected\n_______________________________________________\nC. ແປພາສາລາວເປັນອັງກິດ\n1. ນັກຮຽນບັນທຶກຜົນການທົດລອງ.\n_______________________________________________\n2. ຄູອະທິບາຍວິທີການໃໝ່.\n_______________________________________________\n3. ຫ້ອງສະໝຸດມີແຫຼ່ງຂໍ້ມູນຫຼາຍຢ່າງ.\n_______________________________________________\n4. ການຝຶກຝົນຊ່ວຍພັດທະນາທັກສະ.\n_______________________________________________\n5. ພວກເຮົາປຽບທຽບຜົນການສຶກສາ.\n_______________________________________________\nIELTS English | Lessons 1-10 of 60 13",
+    "answers": "ຄຳຕອບ\nReading check | Sample answers\n1. Many pupils liked science but rarely used the library.\n2. They investigated school water use using books, websites, measurements and an interview.\n3. The first figures seemed inaccurate; they checked equipment, found and corrected a mistake.\n4. They improved research skills and the school adopted two suggestions.\n5. Careful observation, evidence and cooperation can solve practical problems.\n6. The students agreed not to identify staff members in their report.\n7. They should check taps weekly, compare bills each term and share findings with younger classes.\nA. Fill in the blanks\n1. education\n2. student\n3. teacher\n4. classroom\n5. subject\n6. lesson\n7. knowledge\n8. skill\n9. study\n10. practice\nB. Put the words in order\n1. The students recorded the results carefully.\n2. The teacher explained a new method.\n3. Groups compared the information.\n4. The students researched because they wanted evidence.\n5. The class corrected a mistake.\nC. Translation samples\n1. The students recorded the results of the experiment.\n2. The teacher explained a new method.\n3. The library has many resources.\n4. Practice helps improve skills.\n5. We compared the results of the study.\nIELTS English | Lessons 1-10 of 60 14"
+  },
+  {
+    "number": 3,
+    "title": "A Healthier Daily Routine",
+    "passage": "For several months, Mina had trouble staying alert during afternoon classes. She assumed that she simply needed more energy, so she tried drinking sweet beverages and studying later at night. The quick changes did not help. Her older sister suggested that Mina observe her daily routine for a week before choosing a solution. Mina wrote down when she went to sleep, what she ate, how much water she drank and when she felt tired. The record showed a pattern: she often skipped breakfast, ate a very large meal late in the day, and slept fewer than six hours. She also spent little time outside and rarely exercised. Mina spoke with a nurse at a nearby clinic. The nurse asked about her symptoms, checked a few basic measures and explained that one number alone could not describe a person’s health. She recommended a more balanced lifestyle rather than a strict diet. Mina planned regular meals with fruit, grains and a source of protein. She carried a water bottle and took a twenty-minute walk after school. These steps were moderate enough to fit her schedule. She also set a regular bedtime and kept her phone away from her bed. Some days she felt stressed about schoolwork, so she practised slow breathing and divided large assignments into smaller tasks. Mina did not expect her wellbeing to improve overnight. Instead, she chose a realistic goal and monitored how she felt each week. Her family agreed to join her walks, which made the new habit more enjoyable. Mina’s family made a few changes to meals as well. They placed fruit where everyone could see it and prepared simple food before busy mornings. They did not ban favourite dishes; instead, they paid attention to portions and variety. Mina found that a realistic plan was easier to follow than rules that made eating stressful.\n\nThe first two weeks were not perfect. Mina forgot her water bottle twice, and on one evening she stayed up late to finish a project. In the past, she might have decided that one difficult day meant she had failed. This time, she reviewed her notes and looked for a practical adjustment. She put the bottle beside her school bag and began preparing breakfast ingredients the night before. When she felt tired after exercise, she rested rather than increasing the activity too quickly. Her sister reminded her that recovery is part of physical training. Later, Mina developed a cough that continued for several days. The nurse advised her to make an appointment with a doctor because the symptom was not improving. The doctor explained the treatment, how to use the medicine and which signs would require another visit. Mina followed the advice and recovered. She learned that healthy habits can prevent some problems, but they do not replace medical care when someone is ill. Over the next month, Mina noticed that she could concentrate for longer and felt less tired in class. She still had busy days, but she had more energy to manage them. Her sleep became more regular, and she no longer relied on sweet drinks to stay awake. Mina shared her experience with classmates, making clear that people have different needs and that her routine was not a medical plan for everyone. The class discussed how moderate exercise, enough rest and nutritious meals can support health. Mina’s experience showed that lasting change often comes from small actions repeated regularly, careful attention to the body and asking for professional advice when needed. The nurse also reminded Mina that energy and appetite can change for many reasons, including illness, stress and a demanding schedule. If a problem continued, she should seek advice rather than copy a routine from social media. This conversation helped Mina understand that monitoring health was useful, but interpreting symptoms required care.",
+    "wordCount": 633,
+    "vocabulary": [
+      {
+        "word": "health",
+        "meaning": "ສຸຂະພາບ"
+      },
+      {
+        "word": "habit",
+        "meaning": "ນິໄສ"
+      },
+      {
+        "word": "routine",
+        "meaning": "ກິດຈະວັດ"
+      },
+      {
+        "word": "exercise",
+        "meaning": "ອອກກຳລັງກາຍ"
+      },
+      {
+        "word": "energy",
+        "meaning": "ພະລັງງານ"
+      },
+      {
+        "word": "sleep",
+        "meaning": "ນອນຫຼັບ"
+      },
+      {
+        "word": "rest",
+        "meaning": "ພັກຜ່ອນ"
+      },
+      {
+        "word": "balanced",
+        "meaning": "ສົມດຸນ"
+      },
+      {
+        "word": "diet",
+        "meaning": "ອາຫານການກິນ"
+      },
+      {
+        "word": "nutrient",
+        "meaning": "ສານອາຫານ"
+      },
+      {
+        "word": "protein",
+        "meaning": "ໂປຣຕີນ"
+      },
+      {
+        "word": "vitamin",
+        "meaning": "ວິຕາມິນ"
+      },
+      {
+        "word": "mineral",
+        "meaning": "ແຮ່ທາດ"
+      },
+      {
+        "word": "fruit",
+        "meaning": "ໝາກໄມ້"
+      },
+      {
+        "word": "grain",
+        "meaning": "ເມັດພືດ"
+      },
+      {
+        "word": "meal",
+        "meaning": "ອາຫານແຕ່ລະຄາ ບ"
+      },
+      {
+        "word": "portion",
+        "meaning": "ປະລິມານຕໍ່ຄາບ"
+      },
+      {
+        "word": "hydrate",
+        "meaning": "ດື່ມນ້ຳໃຫ້ພໍ"
+      },
+      {
+        "word": "thirsty",
+        "meaning": "ຫິວນ້ຳ"
+      },
+      {
+        "word": "tired",
+        "meaning": "ເມື່ອຍ"
+      },
+      {
+        "word": "stress",
+        "meaning": "ຄວາມຄຽດ"
+      },
+      {
+        "word": "relax",
+        "meaning": "ຜ່ອນຄາຍ"
+      },
+      {
+        "word": "mental",
+        "meaning": "ທາງຈິດໃຈ"
+      },
+      {
+        "word": "physical",
+        "meaning": "ທາງຮ່າງກາຍ"
+      },
+      {
+        "word": "illness",
+        "meaning": "ຄວາມເຈັບປ່ວຍ"
+      },
+      {
+        "word": "symptom",
+        "meaning": "ອາການ"
+      },
+      {
+        "word": "prevent",
+        "meaning": "ປ້ອງກັນ"
+      },
+      {
+        "word": "recover",
+        "meaning": "ຟື້ນຕົວ"
+      },
+      {
+        "word": "doctor",
+        "meaning": "ແພດ"
+      },
+      {
+        "word": "patient",
+        "meaning": "ຄົນເຈັບ"
+      },
+      {
+        "word": "treatment",
+        "meaning": "ການປິ່ນປົວ"
+      },
+      {
+        "word": "medicine",
+        "meaning": "ຢາ"
+      },
+      {
+        "word": "clinic",
+        "meaning": "ຄລີນິກ"
+      },
+      {
+        "word": "appointment",
+        "meaning": "ນັດໝາຍ"
+      },
+      {
+        "word": "advice",
+        "meaning": "ຄຳແນະນຳ"
+      },
+      {
+        "word": "avoid",
+        "meaning": "ຫຼີກລ້ຽງ"
+      },
+      {
+        "word": "smoke",
+        "meaning": "ສູບຢາ"
+      },
+      {
+        "word": "reduce",
+        "meaning": "ຫຼຸດຜ່ອນ"
+      },
+      {
+        "word": "increase",
+        "meaning": "ເພີ່ມຂຶ້ນ"
+      },
+      {
+        "word": "regular",
+        "meaning": "ສະໝ່ຳສະເໝີ"
+      },
+      {
+        "word": "moderate",
+        "meaning": "ພໍດີ"
+      },
+      {
+        "word": "active",
+        "meaning": "ກະຕືລືລົ້ນ"
+      },
+      {
+        "word": "strength",
+        "meaning": "ຄວາມແຂງແຮງ"
+      },
+      {
+        "word": "flexible",
+        "meaning": "ຍືດຫຍຸ່ນ"
+      },
+      {
+        "word": "breathe",
+        "meaning": "ຫາຍໃຈ"
+      },
+      {
+        "word": "monitor",
+        "meaning": "ຕິດຕາມ"
+      },
+      {
+        "word": "measure",
+        "meaning": "ວັດແທກ"
+      },
+      {
+        "word": "wellbeing",
+        "meaning": "ຄວາມເປັນຢູ່ທີ່ດີ"
+      },
+      {
+        "word": "lifestyle",
+        "meaning": "ວິຖີຊີວິດ"
+      },
+      {
+        "word": "appetite",
+        "meaning": "ຄວາມຢາກອາຫາ ນ"
+      }
+    ],
+    "questions": "ຄຳຖາມຄວາມເຂົ້າໃຈ\nAnswer in complete sentences. Use information from both parts of the reading.\n1. What problem or need led to this project?\n________________________________________________________________________________\n2. What steps did the people take to respond?\n________________________________________________________________________________\n3. What difficulty did they face, and how did they handle it?\n________________________________________________________________________________\n4. Name two benefits described in the passage.\n________________________________________________________________________________\n5. What lesson can another community learn from this experience?\n________________________________________________________________________________\n6. What specific evidence or example supports this lesson?\n________________________________________________________________________________\n7. What should the group do next to continue or improve its work?\n________________________________________________________________________________\nIELTS English | Lessons 1-10 of 60 18",
+    "grammar": "ອະທິບາຍຫຼັກໄວຍາກອນຢ່າງລະອຽດ\nCountable and uncountable nouns\nນາມນັບໄດ້ມີຮູບເອກະພົດ/ພະຫູພົດ (an apple, two apples); ນາມນັບບໍ່ໄດ້ໃຊ້ much ແລະບໍ່ເພີ່ມ -s (water,\nadvice).\nshould / must\nshould ໃຊ້ໃຫ້ຄຳແນະນຳ; must ໃຊ້ບອກສິ່ງຈຳເປັນຫຼືກົດ. ຫຼັງຄຳຊ່ວຍໃຊ້ກິລິຍາຮູບພື້ນຖານ. Example: You should\nrest. / Patients must follow the instructions.\ntoo / enough\ntoo + adjective ໝາຍວ່າເກີນໄປ; adjective + enough ໝາຍວ່າພຽງພໍ. Example: The walk was too long. /\nMina felt strong enough to exercise.\nIELTS English | Lessons 1-10 of 60 19",
+    "exercises": "ແບບຝຶກຫັດ\nA. ເຕີມຄຳສັບ\nWord bank: sleep • habit • diet • exercise • health • rest • nutrient • routine • energy •\nbalanced\n1. Good ______ helps people live longer and feel better.\n2. Drinking enough water is a healthy ______.\n3. A morning ______ can make the day easier.\n4. Walking is a simple form of ______.\n5. A short break can restore your ______.\n6. Most adults need enough ______ each night.\n7. The athlete took a day of ______ after training.\n8. A ______ meal includes different kinds of food.\n9. A nutritious ______ should contain vegetables.\n10. Protein is an important ______ in many foods.\nB. ລຽງຄຳໃຫ້ເປັນປະໂຫຍກ\n1. regular exercise / supports / good health\n_______________________________________________\n2. enough sleep / gives / energy\n_______________________________________________\n3. Mina / a healthy routine / follows\n_______________________________________________\n4. the nurse / practical advice / gave\n_______________________________________________\n5. because / she felt tired / Mina / rested\n_______________________________________________\nC. ແປພາສາລາວເປັນອັງກິດ\n1. ການອອກກຳລັງກາຍສະໝ່ຳສະເໝີຊ່ວຍໃຫ້ສຸຂະພາບດີ.\n_______________________________________________\n2. ການນອນພັກຜ່ອນພຽງພໍຊ່ວຍເພີ່ມພະລັງງານ.\n_______________________________________________\n3. ອາຫານທີ່ສົມດຸນມີສານອາຫານຫຼາຍຢ່າງ.\n_______________________________________________\n4. ຄົນເຈັບຄວນປຶກສາແພດ.\n_______________________________________________\n5. ການພັກຜ່ອນຊ່ວຍໃຫ້ຮ່າງກາຍຟື້ນຕົວ.\n_______________________________________________\nIELTS English | Lessons 1-10 of 60 20",
+    "answers": "ຄຳຕອບ\nReading check | Sample answers\n1. Mina was tired in afternoon classes and had irregular sleep and meals.\n2. She recorded her habits, ate balanced meals, drank water and added regular walks.\n3. The new routine felt difficult at first; she set a small goal and increased activity gradually.\n4. She felt less tired, concentrated better and supported physical and mental health.\n5. Small, moderate changes are easier to maintain than extreme plans.\n6. Mina made breakfast easier to prepare and sought medical advice for a symptom that continued.\n7. She should continue moderate habits and ask a health professional about persistent symptoms.\nA. Fill in the blanks\n1. health\n2. habit\n3. routine\n4. exercise\n5. energy\n6. sleep\n7. rest\n8. balanced\n9. diet\n10. nutrient\nB. Put the words in order\n1. Regular exercise supports good health.\n2. Enough sleep gives energy.\n3. Mina follows a healthy routine.\n4. The nurse gave practical advice.\n5. Mina rested because she felt tired.\nC. Translation samples\n1. Regular exercise helps people stay healthy.\n2. Enough sleep helps increase energy.\n3. A balanced diet contains many nutrients.\n4. The patient should consult a doctor.\n5. Rest helps the body recover.\nIELTS English | Lessons 1-10 of 60 21"
+  },
+  {
+    "number": 4,
+    "title": "Technology and Us",
+    "passage": "A youth centre in a rural district wanted to help students who could not visit its library every day. Many lived far from town, and some had family duties after school. The centre decided to build an online platform where users could borrow digital books, receive lesson materials and send questions to a tutor. Its staff first asked students and parents what they needed. Some families had new devices and a reliable internet connection; others shared one old phone or had a weak signal. The design team learned that a digital service would only be useful if people could access it in different conditions. It developed a simple application that worked on small screens and allowed students to download content while they were online, then read it offline later. Staff tested each update with a group of users before making it available to everyone. They also created short instructions for searching the website, opening an account and recovering a forgotten password. During a workshop, students practised sending a message and finding a specific book. A few noticed that the screen was difficult to read, so the team increased the text size and improved navigation. The centre chose software that could be maintained without expensive hardware. It also provided printed materials for learners who could not connect at all. These decisions took time, but they made the service more accessible and efficient. The project demonstrated that innovation does not always require a complicated device. Often, a reliable tool that solves a real problem is more valuable than a new feature that users do not need. The centre wanted the platform to remain useful as technology changed. It chose an application that could work on several types of device, and the team wrote down a maintenance plan. A volunteer with technical experience checked each update before it reached users. This reduced the risk that a new feature would interrupt an important lesson.\n\nThe centre also taught students how to use the internet safely. Tutors explained that a website can look professional and still contain inaccurate information. Students learned to search for the author, check the date and compare important claims with another reliable source. They discussed privacy: an account should use a strong password, and personal details should not be shared publicly. The tutors described common risks, such as suspicious messages and links that ask for private data. They showed students how to report a problem and change their account settings. Families were concerned that young people might spend too much time in front of a screen. The centre listened and agreed on reasonable limits during study sessions, with breaks for conversation and outdoor activity. Technology could support communication, but the tutors did not want it to replace every discussion with a teacher. After six months, the centre reviewed usage information and interviewed students. More than two hundred learners had used the service, including students who lived in distant villages. They reported that they could access information more quickly and ask questions without travelling into town. The centre removed a feature that collected unnecessary data and added audio explanations for learners who preferred listening. A local business donated several used devices, which technicians repaired and distributed. The project still faced challenges: some areas had no signal, and devices needed regular updates and repair. Nevertheless, the staff had created a secure and useful service by focusing on people rather than technology alone. They concluded that digital tools work best when access, privacy, accuracy and human support are considered together. Some students preferred audio, while others learned best from diagrams or printed notes. The team added different formats and let users choose. It avoided collecting information that was not necessary for borrowing books. These small design decisions made the service more inclusive and strengthened trust between students, families and the centre.",
+    "wordCount": 637,
+    "vocabulary": [
+      {
+        "word": "technology",
+        "meaning": "ເຕັກໂນໂລຊີ"
+      },
+      {
+        "word": "device",
+        "meaning": "ອຸປະກອນ"
+      },
+      {
+        "word": "digital",
+        "meaning": "ດິຈິຕອນ"
+      },
+      {
+        "word": "internet",
+        "meaning": "ອິນເຕີເນັດ"
+      },
+      {
+        "word": "website",
+        "meaning": "ເວັບໄຊ"
+      },
+      {
+        "word": "platform",
+        "meaning": "ແພລດຟອມ"
+      },
+      {
+        "word": "application",
+        "meaning": "ແອັບພລິເຄຊັນ"
+      },
+      {
+        "word": "software",
+        "meaning": "ຊອບແວ"
+      },
+      {
+        "word": "hardware",
+        "meaning": "ຮາດແວ"
+      },
+      {
+        "word": "screen",
+        "meaning": "ໜ້າຈໍ"
+      },
+      {
+        "word": "keyboard",
+        "meaning": "ແປ້ນພິມ"
+      },
+      {
+        "word": "password",
+        "meaning": "ລະຫັດຜ່ານ"
+      },
+      {
+        "word": "account",
+        "meaning": "ບັນຊີ"
+      },
+      {
+        "word": "access",
+        "meaning": "ເຂົ້າເຖິງ"
+      },
+      {
+        "word": "connect",
+        "meaning": "ເຊື່ອມຕໍ່"
+      },
+      {
+        "word": "network",
+        "meaning": "ເຄືອຂ່າຍ"
+      },
+      {
+        "word": "signal",
+        "meaning": "ສັນຍານ"
+      },
+      {
+        "word": "download",
+        "meaning": "ດາວໂຫຼດ"
+      },
+      {
+        "word": "upload",
+        "meaning": "ອັບໂຫຼດ"
+      },
+      {
+        "word": "search",
+        "meaning": "ຄົ້ນຫາ"
+      },
+      {
+        "word": "online",
+        "meaning": "ອອນລາຍ"
+      },
+      {
+        "word": "offline",
+        "meaning": "ອອບລາຍ"
+      },
+      {
+        "word": "message",
+        "meaning": "ຂໍ້ຄວາມ"
+      },
+      {
+        "word": "communicate",
+        "meaning": "ສື່ສານ"
+      },
+      {
+        "word": "share",
+        "meaning": "ແບ່ງປັນ"
+      },
+      {
+        "word": "content",
+        "meaning": "ເນື້ອຫາ"
+      },
+      {
+        "word": "media",
+        "meaning": "ສື່"
+      },
+      {
+        "word": "data",
+        "meaning": "ຂໍ້ມູນ"
+      },
+      {
+        "word": "privacy",
+        "meaning": "ຄວາມເປັນສ່ວນຕົ ວ"
+      },
+      {
+        "word": "secure",
+        "meaning": "ປອດໄພ"
+      },
+      {
+        "word": "security",
+        "meaning": "ຄວາມປອດໄພ"
+      },
+      {
+        "word": "risk",
+        "meaning": "ຄວາມສ່ຽງ"
+      },
+      {
+        "word": "protect",
+        "meaning": "ປົກປ້ອງ"
+      },
+      {
+        "word": "reliable",
+        "meaning": "ໜ້າເຊື່ອຖື"
+      },
+      {
+        "word": "accurate",
+        "meaning": "ຖືກຕ້ອງ"
+      },
+      {
+        "word": "efficient",
+        "meaning": "ມີປະສິດທິພາບ"
+      },
+      {
+        "word": "automate",
+        "meaning": "ເຮັດອັດຕະໂນມັດ"
+      },
+      {
+        "word": "artificial",
+        "meaning": "ປະດິດ"
+      },
+      {
+        "word": "intelligence",
+        "meaning": "ປັນຍາ"
+      },
+      {
+        "word": "algorithm",
+        "meaning": "ຂັ້ນຕອນຄຳນວນ"
+      },
+      {
+        "word": "innovation",
+        "meaning": "ນະວັດຕະກຳ"
+      },
+      {
+        "word": "update",
+        "meaning": "ອັບເດດ"
+      },
+      {
+        "word": "battery",
+        "meaning": "ແບັດເຕີຣີ"
+      },
+      {
+        "word": "charge",
+        "meaning": "ສາກໄຟ"
+      },
+      {
+        "word": "replace",
+        "meaning": "ປ່ຽນແທນ"
+      },
+      {
+        "word": "repair",
+        "meaning": "ສ້ອມແປງ"
+      },
+      {
+        "word": "accessibility",
+        "meaning": "ການເຂົ້າເຖິງສຳລັ ບທຸກຄົນ"
+      },
+      {
+        "word": "distraction",
+        "meaning": "ສິ່ງລົບກວນ"
+      },
+      {
+        "word": "limit",
+        "meaning": "ຈຳກັດ"
+      },
+      {
+        "word": "balance",
+        "meaning": "ດຸນດ່ຽງ"
+      }
+    ],
+    "questions": "ຄຳຖາມຄວາມເຂົ້າໃຈ\nAnswer in complete sentences. Use information from both parts of the reading.\n1. What problem or need led to this project?\n________________________________________________________________________________\n2. What steps did the people take to respond?\n________________________________________________________________________________\n3. What difficulty did they face, and how did they handle it?\n________________________________________________________________________________\n4. Name two benefits described in the passage.\n________________________________________________________________________________\n5. What lesson can another community learn from this experience?\n________________________________________________________________________________\n6. What specific evidence or example supports this lesson?\n________________________________________________________________________________\n7. What should the group do next to continue or improve its work?\n________________________________________________________________________________\nIELTS English | Lessons 1-10 of 60 25",
+    "grammar": "ອະທິບາຍຫຼັກໄວຍາກອນຢ່າງລະອຽດ\nPassive voice\nເນັ້ນສິ່ງທີ່ຖືກກະທຳ. ໂຄງສ້າງ be + past participle. Example: The software was updated.\nຖ້າບໍ່ຮູ້ຫຼືບໍ່ຈຳເປັນບອກຜູ້ກະທຳ ບໍ່ຕ້ອງເພີ່ມ by.\nRelative clauses\nwho ໃຊ້ແທນຄົນ, which ແທນສິ່ງຂອງ, that ໃຊ້ໄດ້ທັງສອງ. Example: Students who live far away used the\nplatform.\nFirst conditional\nIf + present simple, will + ກິລິຍາຮູບພື້ນຖານ ໃຊ້ກັບເງື່ອນໄຂທີ່ອາດເກີດໃນອະນາຄົດ. Example: If users\nprotect their passwords, their accounts will be safer.\nIELTS English | Lessons 1-10 of 60 26",
+    "exercises": "ແບບຝຶກຫັດ\nA. ເຕີມຄຳສັບ\nWord bank: platform • device • hardware • internet • technology • application • screen • digital\n• website • software\n1. Modern ______ changes how people communicate.\n2. A phone is a useful ______ for study.\n3. The library offers a ______ copy of the textbook.\n4. We use the ______ to find information online.\n5. The company created a new ______ for its service.\n6. This ______ lets students borrow digital books.\n7. The team updated the ______ last week.\n8. The ______ is the set of instructions used by the computer.\n9. A computer has software and ______.\n10. The ______ became brighter after the update.\nB. ລຽງຄຳໃຫ້ເປັນປະໂຫຍກ\n1. the centre / a new platform / developed\n_______________________________________________\n2. users / their passwords / protect\n_______________________________________________\n3. the website / information / provides\n_______________________________________________\n4. because / the signal was weak / they / downloaded the lesson\n_______________________________________________\n5. students / online / communicate\n_______________________________________________\nC. ແປພາສາລາວເປັນອັງກິດ\n1. ຜູ້ໃຊ້ຄວນປົກປ້ອງລະຫັດຜ່ານຂອງຕົນ.\n_______________________________________________\n2. ເວັບໄຊນີ້ຊ່ວຍໃຫ້ນັກຮຽນຄົ້ນຫາຂໍ້ມູນໄດ້ໄວຂຶ້ນ.\n_______________________________________________\n3. ຂໍ້ມູນສ່ວນຕົວຕ້ອງຖືກປົກປ້ອງ.\n_______________________________________________\n4. ນັກຮຽນດາວໂຫຼດບົດຮຽນກ່ອນອອບລາຍ.\n_______________________________________________\n5. ເຕັກໂນໂລຊີຊ່ວຍໃຫ້ຄົນສື່ສານໄດ້ສະດວກ.\n_______________________________________________\nIELTS English | Lessons 1-10 of 60 27",
+    "answers": "ຄຳຕອບ\nReading check | Sample answers\n1. Students needed better access to books and online lessons.\n2. The centre updated its platform, added offline materials and taught online safety.\n3. Older devices and weak internet made access difficult; staff kept printed resources and improved the\napplication.\n4. More students could use the service, including learners living far away.\n5. Technology helps when it is accessible, secure and used responsibly.\n6. The team tested updates, changed text size, added audio and avoided collecting unnecessary personal\ndata.\n7. It should keep repairing devices, updating the service and providing alternatives where there is no\nsignal.\nA. Fill in the blanks\n1. technology\n2. device\n3. digital\n4. internet\n5. website\n6. platform\n7. application\n8. software\n9. hardware\n10. screen\nB. Put the words in order\n1. The centre developed a new platform.\n2. Users protect their passwords.\n3. The website provides information.\n4. They downloaded the lesson because the signal was weak.\n5. Students communicate online.\nC. Translation samples\n1. Users should protect their passwords.\n2. This website helps students search for information more quickly.\n3. Personal data must be protected.\n4. Students download the lesson before going offline.\n5. Technology helps people communicate conveniently.\nIELTS English | Lessons 1-10 of 60 28"
+  },
+  {
+    "number": 5,
+    "title": "Building Better Cities",
+    "passage": "As the population of Riverside grew, a narrow road beside the primary school became increasingly dangerous. Each morning, cars, buses and delivery vehicles competed for space. Children crossed between parked vehicles, while older residents found it difficult to walk along the broken sidewalk. The district had no nearby park, and the bus stop was not accessible to people using wheelchairs. Residents complained about traffic, noise and pollution, but they did not all want the same solution. Some shop owners feared that removing parking spaces would reduce business. Parents wanted a safe crossing, and cyclists asked for a marked lane. The city’s planning team arranged a meeting in the neighbourhood rather than deciding from an office. Residents described how they used the street at different times of day. A transport officer brought information about traffic volume and accidents. The group compared possible designs and asked which changes would provide the greatest benefit while remaining affordable. Planners proposed a raised crossing, wider sidewalks, better lighting and a small green space on an unused lot. They also recommended a short bicycle lane connecting the school to the bus stop. To protect local businesses, deliveries would be scheduled during quieter hours, and signs would direct customers to nearby parking. The plan included a budget for construction and long-term maintenance. It also considered housing: the district was developing quickly, and rising rent could force some residents to leave. The planners recommended keeping a portion of future housing affordable. No design could solve every problem, but the residents agreed that safer walking routes and public space should be the first priorities. Before construction, the planning team marked the proposed changes on a large map. Residents placed stickers where they felt unsafe and drew the routes they used to reach school, shops and public transport. The map revealed that people avoided one dark corner at night, a detail that the traffic counts had not shown.\n\nConstruction began during the summer break. Workers repaired the sidewalk, installed lights and built the raised crossing. The city published a weekly schedule so shop owners could prepare for temporary changes. A project manager met with residents every two weeks and explained delays when heavy rain interrupted the work. This communication mattered: at first, several businesses had assumed the city would close the whole road. Instead, the team kept one lane open and placed signs where drivers could see them. The new green space included shade trees, benches and a drinking fountain. A local group helped choose plants that could survive hot weather and required little water. When the street reopened, volunteers showed children how to use the crossing safely. The city measured traffic speed and asked residents about their experience. Drivers moved more slowly near the school, and more families walked to the bus stop. Older residents used the benches, while nearby shops reported that customers still visited. However, one section of the bicycle lane ended before a major intersection, so cyclists said it did not yet feel safe. The city agreed to study how the lane could connect to the wider transport network. The project illustrated why urban development needs more than construction. Good infrastructure should be accessible, convenient and maintained over time. Residents helped planners understand daily needs, while evidence helped the city compare options. The work did not remove every traffic problem or guarantee affordable housing, but it made one neighbourhood safer and more welcoming. The council used the results to improve its policy for future projects and invited people in other districts to participate before new plans were finalised. The city also asked an access adviser to review the design before approval. The adviser checked the slope of the sidewalk, the width of the crossing and the position of the bus stop. Making adjustments on paper cost little; changing the concrete after construction would have been much more expensive.",
+    "wordCount": 642,
+    "vocabulary": [
+      {
+        "word": "urban",
+        "meaning": "ຕົວເມືອງ"
+      },
+      {
+        "word": "rural",
+        "meaning": "ຊົນນະບົດ"
+      },
+      {
+        "word": "population",
+        "meaning": "ປະຊາກອນ"
+      },
+      {
+        "word": "district",
+        "meaning": "ເຂດ"
+      },
+      {
+        "word": "neighbourh ood",
+        "meaning": "ຄຸ້ມບ້ານ"
+      },
+      {
+        "word": "resident",
+        "meaning": "ຜູ້ອາໄສ"
+      },
+      {
+        "word": "housing",
+        "meaning": "ທີ່ຢູ່ອາໄສ"
+      },
+      {
+        "word": "apartment",
+        "meaning": "ອາພາດເມັນ"
+      },
+      {
+        "word": "building",
+        "meaning": "ອາຄານ"
+      },
+      {
+        "word": "construction",
+        "meaning": "ການກໍ່ສ້າງ"
+      },
+      {
+        "word": "infrastructure",
+        "meaning": "ໂຄງລ່າງພື້ນຖານ"
+      },
+      {
+        "word": "transport",
+        "meaning": "ການຂົນສົ່ງ"
+      },
+      {
+        "word": "commute",
+        "meaning": "ເດີນທາງໄປວຽກ"
+      },
+      {
+        "word": "traffic",
+        "meaning": "ການຈະລາຈອນ"
+      },
+      {
+        "word": "congestion",
+        "meaning": "ຄວາມແອອັດ"
+      },
+      {
+        "word": "pedestrian",
+        "meaning": "ຄົນຍ່າງ"
+      },
+      {
+        "word": "sidewalk",
+        "meaning": "ທາງຍ່າງ"
+      },
+      {
+        "word": "crossing",
+        "meaning": "ທາງຂ້າມ"
+      },
+      {
+        "word": "bicycle",
+        "meaning": "ລົດຖີບ"
+      },
+      {
+        "word": "public",
+        "meaning": "ສາທາລະນະ"
+      },
+      {
+        "word": "facility",
+        "meaning": "ສິ່ງອຳນວຍຄວາມ ສະດວກ"
+      },
+      {
+        "word": "service",
+        "meaning": "ການບໍລິການ"
+      },
+      {
+        "word": "access",
+        "meaning": "ການເຂົ້າເຖິງ"
+      },
+      {
+        "word": "affordable",
+        "meaning": "ລາຄາຈັບຕ້ອງໄດ້"
+      },
+      {
+        "word": "rent",
+        "meaning": "ຄ່າເຊົ່າ"
+      },
+      {
+        "word": "income",
+        "meaning": "ລາຍຮັບ"
+      },
+      {
+        "word": "employment",
+        "meaning": "ການຈ້າງງານ"
+      },
+      {
+        "word": "business",
+        "meaning": "ທຸລະກິດ"
+      },
+      {
+        "word": "commercial",
+        "meaning": "ທາງການຄ້າ"
+      },
+      {
+        "word": "design",
+        "meaning": "ການອອກແບບ"
+      },
+      {
+        "word": "space",
+        "meaning": "ພື້ນທີ່"
+      },
+      {
+        "word": "park",
+        "meaning": "ສວນສາທາລະນະ"
+      },
+      {
+        "word": "green",
+        "meaning": "ສີຂຽວ"
+      },
+      {
+        "word": "pollution",
+        "meaning": "ມົນລະພິດ"
+      },
+      {
+        "word": "noise",
+        "meaning": "ສຽງລົບກວນ"
+      },
+      {
+        "word": "safety",
+        "meaning": "ຄວາມປອດໄພ"
+      },
+      {
+        "word": "crime",
+        "meaning": "ອາຊະຍາກຳ"
+      },
+      {
+        "word": "community",
+        "meaning": "ຊຸມຊົນ"
+      },
+      {
+        "word": "participate",
+        "meaning": "ເຂົ້າຮ່ວມ"
+      },
+      {
+        "word": "consult",
+        "meaning": "ປຶກສາ"
+      },
+      {
+        "word": "policy",
+        "meaning": "ນະໂຍບາຍ"
+      },
+      {
+        "word": "develop",
+        "meaning": "ພັດທະນາ"
+      },
+      {
+        "word": "sustainable",
+        "meaning": "ຍືນຍົງ"
+      },
+      {
+        "word": "accessible",
+        "meaning": "ເຂົ້າເຖິງໄດ້"
+      },
+      {
+        "word": "efficient",
+        "meaning": "ມີປະສິດທິພາບ"
+      },
+      {
+        "word": "maintain",
+        "meaning": "ບຳລຸງຮັກສາ"
+      },
+      {
+        "word": "quality",
+        "meaning": "ຄຸນນະພາບ"
+      },
+      {
+        "word": "convenient",
+        "meaning": "ສະດວກ"
+      },
+      {
+        "word": "future",
+        "meaning": "ອະນາຄົດ"
+      },
+      {
+        "word": "municipal",
+        "meaning": "ຂອງເທດສະບານ"
+      }
+    ],
+    "questions": "ຄຳຖາມຄວາມເຂົ້າໃຈ\nAnswer in complete sentences. Use information from both parts of the reading.\n1. What problem or need led to this project?\n________________________________________________________________________________\n2. What steps did the people take to respond?\n________________________________________________________________________________\n3. What difficulty did they face, and how did they handle it?\n________________________________________________________________________________\n4. Name two benefits described in the passage.\n________________________________________________________________________________\n5. What lesson can another community learn from this experience?\n________________________________________________________________________________\n6. What specific evidence or example supports this lesson?\n________________________________________________________________________________\n7. What should the group do next to continue or improve its work?\n________________________________________________________________________________\nIELTS English | Lessons 1-10 of 60 32",
+    "grammar": "ອະທິບາຍຫຼັກໄວຍາກອນຢ່າງລະອຽດ\nComparatives\nປຽບທຽບສອງສິ່ງ: adjective + -er + than ຫຼື more + adjective + than. Example: The new crossing is\nsafer than the old one.\nInfinitive of purpose\nto + ກິລິຍາ ໃຊ້ບອກຈຸດປະສົງ. Example: The city added lights to improve safety.\nThere is / There are\nThere is + ນາມເອກະພົດ; There are + ນາມພະຫູພົດ. Example: There is a park. / There are two bus\nstops.\nIELTS English | Lessons 1-10 of 60 33",
+    "exercises": "ແບບຝຶກຫັດ\nA. ເຕີມຄຳສັບ\nWord bank: resident • rural • building • district • urban • housing • construction • population •\nneighbourhood • apartment\n1. The ______ area of the city has grown quickly.\n2. Some families prefer a ______ village to a busy town.\n3. The ______ increased by ten thousand people.\n4. This ______ has several schools and shops.\n5. Our ______ has a small park and a clinic.\n6. Every ______ can attend the public meeting.\n7. Affordable ______ is important for families.\n8. They rent an ______ near the station.\n9. The new ______ will contain a health centre.\n10. Safe ______ should follow the city plan.\nB. ລຽງຄຳໃຫ້ເປັນປະໂຫຍກ\n1. the city / wider sidewalks / built\n_______________________________________________\n2. residents / a meeting / attended\n_______________________________________________\n3. the bus stop / accessible / is\n_______________________________________________\n4. because / traffic was heavy / the crossing / was raised\n_______________________________________________\n5. planners / residents / consulted\n_______________________________________________\nC. ແປພາສາລາວເປັນອັງກິດ\n1. ທາງຍ່າງໃໝ່ເຮັດໃຫ້ຄົນຍ່າງປອດໄພຂຶ້ນ.\n_______________________________________________\n2. ຊາວບ້ານເຂົ້າຮ່ວມວາງແຜນພັດທະນາເມືອງ.\n_______________________________________________\n3. ສວນສາທາລະນະຢູ່ໃກ້ຄຸ້ມບ້ານ.\n_______________________________________________\n4. ລົດຖີບຊ່ວຍຫຼຸດມົນລະພິດ.\n_______________________________________________\n5. ເມືອງຄວນມີທີ່ຢູ່ອາໄສລາຄາຈັບຕ້ອງໄດ້.\n_______________________________________________\nIELTS English | Lessons 1-10 of 60 34",
+    "answers": "ຄຳຕອບ\nReading check | Sample answers\n1. Traffic made road crossings unsafe, while sidewalks and parks were limited.\n2. Planners consulted residents and proposed sidewalks, lighting, crossings and green space.\n3. Businesses worried construction would reduce income; a schedule and updates helped them prepare.\n4. People could walk more safely, and the park offered a nearby place to rest.\n5. Good city planning should include residents and serve different needs.\n6. The route map showed a dark corner residents avoided; an access adviser checked slopes and crossings.\n7. The city should connect the unfinished bicycle lane safely and continue monitoring the street.\nA. Fill in the blanks\n1. urban\n2. rural\n3. population\n4. district\n5. neighbourhood\n6. resident\n7. housing\n8. apartment\n9. building\n10. construction\nB. Put the words in order\n1. The city built wider sidewalks.\n2. Residents attended a meeting.\n3. The bus stop is accessible.\n4. The crossing was raised because traffic was heavy.\n5. Planners consulted residents.\nC. Translation samples\n1. The new sidewalk makes it safer for pedestrians.\n2. Residents participated in planning the city’s development.\n3. The public park is near the neighbourhood.\n4. Bicycles help reduce pollution.\n5. The city should have affordable housing.\nIELTS English | Lessons 1-10 of 60 35"
+  },
+  {
+    "number": 6,
+    "title": "Work, Teams and Change",
+    "passage": "After finishing her degree, Dara applied for a position at a small company that produced educational materials. She had completed a university project, volunteered at a youth centre and learned to use several design programs, but she had never worked in a formal office. Before the interview, she read the job description and prepared examples that showed her skills. The manager asked how she handled deadlines and disagreements. Dara explained that she divided a large task into smaller steps and asked colleagues for feedback. She was honest about the areas where she still needed training. The company offered her a six-month contract with a clear salary, schedule and list of duties. On her first day, her manager introduced her to the team and described how each employee contributed. One colleague checked facts, another edited language, and Dara prepared illustrations. The group had to finish a new workbook within four weeks. They planned the work together and set a deadline for each section. A few days later, two colleagues disagreed about the layout. Rather than ignoring the conflict, Dara asked them to explain what they wanted readers to understand. The team tested both designs with a small group of students and used the feedback to choose a clearer version. This helped them resolve the disagreement with evidence instead of personal criticism. Dara learned that professional communication involves asking questions, listening carefully and explaining decisions. She also discovered that cooperation does not mean everyone must have the same opinion. A team can work well when members understand their responsibilities and respect each other’s expertise. The company assigned a mentor to Dara during her first month. They met briefly each week to discuss questions and review her workload. Dara learned how to use the company’s shared records and how to tell a manager when a deadline was at risk. The support helped her become independent without expecting her to know everything immediately.\n\nAs Dara gained experience, she became more productive and confident. Her manager gave specific feedback, pointing out where her work was strong and where she could improve. The company arranged training in project planning and accessibility. Dara learned how to make materials easier to read for students with different needs. She also helped a new employee understand the design system. During a busy month, two deadlines fell on the same day. Dara spoke with her manager early, described the time required for each task and asked which should come first. They negotiated a realistic schedule rather than allowing both projects to fall behind. The company later offered her additional responsibility and considered her for a promotion. Dara appreciated the opportunity, but she was also studying in the evening. She asked whether she could work flexible hours on two days each week. Because her performance had been reliable, the employer agreed to a temporary arrangement. Dara understood that not every workplace can make the same adjustment, but clear communication made it possible to discuss options. The company also improved its benefits and made the process for applying for leave easier to understand. Dara’s experience changed her view of a career. A good occupation is not defined only by salary or status. Fair treatment, useful training, respectful leadership and a reasonable work-life balance also matter. She continued to set goals, evaluate her progress and learn from mistakes. After a year, she had built stronger expertise and a professional network. She felt prepared to take on more complex work, while knowing that success depended on the contributions of the whole team. The team also started a simple review after completing each workbook. Members discussed what had gone well, which steps had caused delays and what they would change next time. Dara found that this kind of feedback was more useful than a general compliment because it gave everyone a practical way to improve.",
+    "wordCount": 639,
+    "vocabulary": [
+      {
+        "word": "career",
+        "meaning": "ອາຊີບ"
+      },
+      {
+        "word": "occupation",
+        "meaning": "ອາຊີບການງານ"
+      },
+      {
+        "word": "workplace",
+        "meaning": "ສະຖານທີ່ເຮັດວຽ ກ"
+      },
+      {
+        "word": "employee",
+        "meaning": "ພະນັກງານ"
+      },
+      {
+        "word": "employer",
+        "meaning": "ນາຍຈ້າງ"
+      },
+      {
+        "word": "colleague",
+        "meaning": "ເພື່ອນຮ່ວມງານ"
+      },
+      {
+        "word": "manager",
+        "meaning": "ຜູ້ຈັດການ"
+      },
+      {
+        "word": "leadership",
+        "meaning": "ການນຳພາ"
+      },
+      {
+        "word": "teamwork",
+        "meaning": "ການເຮັດວຽກເປັນ ທີມ"
+      },
+      {
+        "word": "responsibility",
+        "meaning": "ຄວາມຮັບຜິດຊອບ"
+      },
+      {
+        "word": "task",
+        "meaning": "ໜ້າວຽກ"
+      },
+      {
+        "word": "duty",
+        "meaning": "ໜ້າທີ່"
+      },
+      {
+        "word": "deadline",
+        "meaning": "ກຳນົດສົ່ງ"
+      },
+      {
+        "word": "schedule",
+        "meaning": "ຕາຕະລາງ"
+      },
+      {
+        "word": "shift",
+        "meaning": "ກະວຽກ"
+      },
+      {
+        "word": "salary",
+        "meaning": "ເງິນເດືອນ"
+      },
+      {
+        "word": "wage",
+        "meaning": "ຄ່າແຮງງານ"
+      },
+      {
+        "word": "income",
+        "meaning": "ລາຍຮັບ"
+      },
+      {
+        "word": "benefit",
+        "meaning": "ສະຫວັດດິການ"
+      },
+      {
+        "word": "contract",
+        "meaning": "ສັນຍາ"
+      },
+      {
+        "word": "interview",
+        "meaning": "ສຳພາດ"
+      },
+      {
+        "word": "applicant",
+        "meaning": "ຜູ້ສະໝັກ"
+      },
+      {
+        "word": "qualification",
+        "meaning": "ຄຸນວຸດທິ"
+      },
+      {
+        "word": "experience",
+        "meaning": "ປະສົບການ"
+      },
+      {
+        "word": "expertise",
+        "meaning": "ຄວາມຊຳນານ"
+      },
+      {
+        "word": "training",
+        "meaning": "ການຝຶກອົບຮົມ"
+      },
+      {
+        "word": "promotion",
+        "meaning": "ການເລື່ອນຕຳແໜ່ ງ"
+      },
+      {
+        "word": "opportunity",
+        "meaning": "ໂອກາດ"
+      },
+      {
+        "word": "profession",
+        "meaning": "ວິຊາຊີບ"
+      },
+      {
+        "word": "temporary",
+        "meaning": "ຊົ່ວຄາວ"
+      },
+      {
+        "word": "permanent",
+        "meaning": "ຖາວອນ"
+      },
+      {
+        "word": "remote",
+        "meaning": "ເຮັດວຽກທາງໄກ"
+      },
+      {
+        "word": "flexible",
+        "meaning": "ຍືດຫຍຸ່ນ"
+      },
+      {
+        "word": "productive",
+        "meaning": "ມີຜົນງານດີ"
+      },
+      {
+        "word": "efficient",
+        "meaning": "ມີປະສິດທິພາບ"
+      },
+      {
+        "word": "communicate",
+        "meaning": "ສື່ສານ"
+      },
+      {
+        "word": "negotiate",
+        "meaning": "ເຈລະຈາ"
+      },
+      {
+        "word": "cooperate",
+        "meaning": "ຮ່ວມມື"
+      },
+      {
+        "word": "conflict",
+        "meaning": "ຄວາມຂັດແຍ້ງ"
+      },
+      {
+        "word": "resolve",
+        "meaning": "ແກ້ໄຂ"
+      },
+      {
+        "word": "feedback",
+        "meaning": "ຄຳຕິຊົມ"
+      },
+      {
+        "word": "evaluate",
+        "meaning": "ປະເມີນ"
+      },
+      {
+        "word": "performance",
+        "meaning": "ຜົນງານ"
+      },
+      {
+        "word": "achieve",
+        "meaning": "ບັນລຸ"
+      },
+      {
+        "word": "motivate",
+        "meaning": "ກະຕຸ້ນ"
+      },
+      {
+        "word": "professional",
+        "meaning": "ເປັນມືອາຊີບ"
+      },
+      {
+        "word": "balance",
+        "meaning": "ດຸນດ່ຽງ"
+      },
+      {
+        "word": "resign",
+        "meaning": "ລາອອກ"
+      },
+      {
+        "word": "retire",
+        "meaning": "ອອກບຳນານ"
+      },
+      {
+        "word": "overtime",
+        "meaning": "ວຽກລ່ວງເວລາ"
+      }
+    ],
+    "questions": "ຄຳຖາມຄວາມເຂົ້າໃຈ\nAnswer in complete sentences. Use information from both parts of the reading.\n1. What problem or need led to this project?\n________________________________________________________________________________\n2. What steps did the people take to respond?\n________________________________________________________________________________\n3. What difficulty did they face, and how did they handle it?\n________________________________________________________________________________\n4. Name two benefits described in the passage.\n________________________________________________________________________________\n5. What lesson can another community learn from this experience?\n________________________________________________________________________________\n6. What specific evidence or example supports this lesson?\n________________________________________________________________________________\n7. What should the group do next to continue or improve its work?\n________________________________________________________________________________\nIELTS English | Lessons 1-10 of 60 39",
+    "grammar": "ອະທິບາຍຫຼັກໄວຍາກອນຢ່າງລະອຽດ\nPresent perfect with for / since\nhave/has + past participle ກັບ for + ໄລຍະເວລາ ຫຼື since + ຈຸດເລີ່ມ. Example: Dara has worked there\nfor six months. / She has studied since March.\nModal verbs\ncan, could, may, might, should, must ຕາມດ້ວຍກິລິຍາຮູບພື້ນຖານ. Example: Teams can resolve conflict\nearly.\nFirst conditional\nIf + present simple, will + base verb. ບໍ່ໃຊ້ will ໃນສ່ວນ if. Example: If employees communicate\nclearly, the team will work better.\nIELTS English | Lessons 1-10 of 60 40",
+    "exercises": "ແບບຝຶກຫັດ\nA. ເຕີມຄຳສັບ\nWord bank: colleague • occupation • teamwork • employee • career • manager • responsibility\n• workplace • employer • leadership\n1. She hopes to build a ______ in engineering.\n2. His ______ is teaching mathematics.\n3. The company moved to a larger ______.\n4. Each ______ receives safety training.\n5. The ______ interviewed three applicants.\n6. A helpful ______ showed me the new system.\n7. The ______ organised the weekly meeting.\n8. Good ______ helps a team work toward one goal.\n9. Their ______ produced the report together.\n10. Every worker has a clear ______.\nB. ລຽງຄຳໃຫ້ເປັນປະໂຫຍກ\n1. Dara / a new position / applied for\n_______________________________________________\n2. the manager / useful feedback / gave\n_______________________________________________\n3. colleagues / the project / completed\n_______________________________________________\n4. because / deadlines changed / the team / met\n_______________________________________________\n5. employees / their skills / improve\n_______________________________________________\nC. ແປພາສາລາວເປັນອັງກິດ\n1. ພະນັກງານຮ່ວມມືກັນເພື່ອໃຫ້ບັນລຸກຳນົດສົ່ງ.\n_______________________________________________\n2. ຜູ້ຈັດການໃຫ້ຄຳຕິຊົມທີ່ເປັນປະໂຫຍດ.\n_______________________________________________\n3. ພະນັກງານມີໜ້າທີ່ຊັດເຈນ.\n_______________________________________________\n4. ການຝຶກອົບຮົມຊ່ວຍພັດທະນາອາຊີບ.\n_______________________________________________\n5. ພວກເຮົາຄວນແກ້ໄຂຄວາມຂັດແຍ້ງຢ່າງສຸພາບ.\n_______________________________________________\nIELTS English | Lessons 1-10 of 60 41",
+    "answers": "ຄຳຕອບ\nReading check | Sample answers\n1. Dara needed to start her career and adapt to a new team.\n2. She learned her duties, trained with colleagues, communicated and shared skills.\n3. Colleagues disagreed about task division; the manager encouraged clear communication and early\nresolution.\n4. Dara gained experience, responsibility and a chance for promotion.\n5. Career success includes teamwork, responsibility and continued learning.\n6. A mentor helped Dara learn the system, and the team reviewed completed work to improve future\nprojects.\n7. Dara should keep training, asking for feedback and communicating early about workloads.\nA. Fill in the blanks\n1. career\n2. occupation\n3. workplace\n4. employee\n5. employer\n6. colleague\n7. manager\n8. leadership\n9. teamwork\n10. responsibility\nB. Put the words in order\n1. Dara applied for a new position.\n2. The manager gave useful feedback.\n3. Colleagues completed the project.\n4. The team met because deadlines changed.\n5. Employees improve their skills.\nC. Translation samples\n1. Employees cooperated to meet the deadline.\n2. The manager gave useful feedback.\n3. Employees have clear duties.\n4. Training helps develop a career.\n5. We should resolve conflict respectfully.\nIELTS English | Lessons 1-10 of 60 42"
+  },
+  {
+    "number": 7,
+    "title": "Travel with Purpose",
+    "passage": "When the Somchai family planned a visit to an old riverside town, they wanted more than a quick photograph at its famous landmark. They hoped to learn about local culture and support small businesses. Before travelling, they compared routes by railway, bus and ferry. The train was slower than a flight but allowed them to see the countryside and produced less pollution per passenger. They booked a family-run guesthouse close to the station and checked their tickets, passport details and luggage. Their departure was delayed when heavy rain affected the railway. The family contacted their host to explain the late arrival, and the host sent directions to a nearby café where they could wait safely. The next morning, a local guide met them outside the museum. She explained that the town had been an important trading centre for generations. Its buildings reflected several periods of history, and some customs were still part of daily life. The guide asked visitors not to touch fragile objects or enter a temple during a ceremony. The family listened and asked questions respectfully. At lunchtime, they tried a regional cuisine made from ingredients grown nearby. They bought fruit from a market and a hand-made souvenir from a craft shop. The guide explained that tourism created employment for drivers, cooks and artists, and brought income to local families. However, an increase in visitors could also create crowding, litter and pressure on historic buildings. The family understood that responsible travel required attention to the people who lived at the destination, not only to the needs of tourists. The guide recommended that visitors book with small local operators and ask before entering private areas. The family followed this advice and kept noise low near homes. They learned that good behaviour could make a visit more welcoming for residents and help protect the places that tourists came to see.\n\nOn the second day, the family joined a small walking tour through a neighbourhood away from the busiest streets. Their guide introduced them to a host family that prepared traditional food. The visitors asked permission before taking photographs and learned why certain customs were important. They also heard that some residents worried about the rising cost of accommodation during the high season. The town council had begun limiting the number of large tour vehicles near the old centre and encouraging visitors to use public transport. These measures helped reduce noise and protect narrow streets, although they required clear information for tourists. The family travelled by ferry to a village on the opposite bank. During the trip, the guide pointed out a wetland that supported fish and birds. Local people were working to keep plastic waste out of the river. The visitors bought drinks in reusable bottles and put their rubbish in the correct disposal bins. Before leaving, they thanked their hosts and wrote a review describing what they had learned, rather than only rating the room. The family’s journey had included a delay and a change of plan, but these did not spoil the experience. They discovered that travel could create lasting memories when visitors showed respect and supported local services. They also saw how careful tourism could benefit the local economy while helping preserve heritage and the environment. On the way home, the children suggested choosing a nearby destination for their next trip and travelling by train again. Their parents agreed that exploring more slowly had made the visit more meaningful. The town had introduced a visitor information desk where travellers could learn about routes, local customs and seasonal events. Staff encouraged visitors to travel outside the busiest months. This helped spread income through the year and gave local workers a steadier schedule, while reducing pressure on the most crowded historic streets.",
+    "wordCount": 623,
+    "vocabulary": [
+      {
+        "word": "travel",
+        "meaning": "ເດີນທາງ"
+      },
+      {
+        "word": "journey",
+        "meaning": "ການເດີນທາງ"
+      },
+      {
+        "word": "destination",
+        "meaning": "ຈຸດໝາຍປາຍທາງ"
+      },
+      {
+        "word": "tourist",
+        "meaning": "ນັກທ່ອງທ່ຽວ"
+      },
+      {
+        "word": "visitor",
+        "meaning": "ຜູ້ມາຢ້ຽມຢາມ"
+      },
+      {
+        "word": "tourism",
+        "meaning": "ການທ່ອງທ່ຽວ"
+      },
+      {
+        "word": "culture",
+        "meaning": "ວັດທະນະທຳ"
+      },
+      {
+        "word": "tradition",
+        "meaning": "ປະເພນີ"
+      },
+      {
+        "word": "custom",
+        "meaning": "ຂະນົບທຳນຽມ"
+      },
+      {
+        "word": "heritage",
+        "meaning": "ມໍລະດົກ"
+      },
+      {
+        "word": "historic",
+        "meaning": "ປະຫວັດສາດ"
+      },
+      {
+        "word": "landmark",
+        "meaning": "ສະຖານທີ່ສຳຄັນ"
+      },
+      {
+        "word": "museum",
+        "meaning": "ພິພິທະພັນ"
+      },
+      {
+        "word": "guide",
+        "meaning": "ຜູ້ນຳທ່ຽວ"
+      },
+      {
+        "word": "local",
+        "meaning": "ທ້ອງຖິ່ນ"
+      },
+      {
+        "word": "host",
+        "meaning": "ເຈົ້າພາບ"
+      },
+      {
+        "word": "accommod ation",
+        "meaning": "ທີ່ພັກ"
+      },
+      {
+        "word": "reservation",
+        "meaning": "ການຈອງ"
+      },
+      {
+        "word": "luggage",
+        "meaning": "ກະເປົາເດີນທາງ"
+      },
+      {
+        "word": "passport",
+        "meaning": "ໜັງສືຜ່ານແດນ"
+      },
+      {
+        "word": "airport",
+        "meaning": "ສະໜາມບິນ"
+      },
+      {
+        "word": "departure",
+        "meaning": "ການອອກເດີນທາງ"
+      },
+      {
+        "word": "arrival",
+        "meaning": "ການມາຮອດ"
+      },
+      {
+        "word": "route",
+        "meaning": "ເສັ້ນທາງ"
+      },
+      {
+        "word": "vehicle",
+        "meaning": "ພາຫະນະ"
+      },
+      {
+        "word": "railway",
+        "meaning": "ທາງລົດໄຟ"
+      },
+      {
+        "word": "ferry",
+        "meaning": "ເຮືອຂ້າມຟາກ"
+      },
+      {
+        "word": "ticket",
+        "meaning": "ປີ້"
+      },
+      {
+        "word": "fare",
+        "meaning": "ຄ່າໂດຍສານ"
+      },
+      {
+        "word": "delay",
+        "meaning": "ຄວາມລ່າຊ້າ"
+      },
+      {
+        "word": "cancel",
+        "meaning": "ຍົກເລີກ"
+      },
+      {
+        "word": "explore",
+        "meaning": "ສຳຫຼວດ"
+      },
+      {
+        "word": "discover",
+        "meaning": "ຄົ້ນພົບ"
+      },
+      {
+        "word": "adventure",
+        "meaning": "ການຜະຈົນໄພ"
+      },
+      {
+        "word": "memory",
+        "meaning": "ຄວາມຊົງຈຳ"
+      },
+      {
+        "word": "souvenir",
+        "meaning": "ຂອງທີ່ລະນຶກ"
+      },
+      {
+        "word": "cuisine",
+        "meaning": "ອາຫານທ້ອງຖິ່ນ"
+      },
+      {
+        "word": "respect",
+        "meaning": "ເຄົາລົບ"
+      },
+      {
+        "word": "behaviour",
+        "meaning": "ພຶດຕິກຳ"
+      },
+      {
+        "word": "responsible",
+        "meaning": "ຮັບຜິດຊອບ"
+      },
+      {
+        "word": "sustainable",
+        "meaning": "ຍືນຍົງ"
+      },
+      {
+        "word": "environment",
+        "meaning": "ສິ່ງແວດລ້ອມ"
+      },
+      {
+        "word": "preserve",
+        "meaning": "ຮັກສາ"
+      },
+      {
+        "word": "support",
+        "meaning": "ສະໜັບສະໜູນ"
+      },
+      {
+        "word": "economy",
+        "meaning": "ເສດຖະກິດ"
+      },
+      {
+        "word": "benefit",
+        "meaning": "ປະໂຫຍດ"
+      },
+      {
+        "word": "crowd",
+        "meaning": "ຝູງຊົນ"
+      },
+      {
+        "word": "season",
+        "meaning": "ລະດູການ"
+      },
+      {
+        "word": "remote",
+        "meaning": "ຫ່າງໄກ"
+      },
+      {
+        "word": "itinerary",
+        "meaning": "ແຜນການເດີນທາງ"
+      }
+    ],
+    "questions": "ຄຳຖາມຄວາມເຂົ້າໃຈ\nAnswer in complete sentences. Use information from both parts of the reading.\n1. What problem or need led to this project?\n________________________________________________________________________________\n2. What steps did the people take to respond?\n________________________________________________________________________________\n3. What difficulty did they face, and how did they handle it?\n________________________________________________________________________________\n4. Name two benefits described in the passage.\n________________________________________________________________________________\n5. What lesson can another community learn from this experience?\n________________________________________________________________________________\n6. What specific evidence or example supports this lesson?\n________________________________________________________________________________\n7. What should the group do next to continue or improve its work?\n________________________________________________________________________________\nIELTS English | Lessons 1-10 of 60 46",
+    "grammar": "ອະທິບາຍຫຼັກໄວຍາກອນຢ່າງລະອຽດ\nPast continuous\nwas/were + verb-ing ໃຊ້ກັບການກະທຳທີ່ກຳລັງເກີດໃນອະດີດ. ອີກເຫດການໜຶ່ງອາດເຂົ້າມາຂັດ. Example: They\nwere travelling when the train was delayed.\nArticles a / an / the\na/an ໃຊ້ກັບສິ່ງທົ່ວໄປທີ່ນັບໄດ້ເອກະພົດ; an ຢູ່ກ່ອນສຽງສະຫຼະ. the ໃຊ້ເມື່ອຮູ້ວ່າໝາຍເຖິງສິ່ງໃດ.\nGerunds after prepositions\nຫຼັງຄຳບຸພະບົດເຊັ່ນ by, before, after ໃຊ້ verb-ing. Example: Visitors can help by choosing local\nservices.\nIELTS English | Lessons 1-10 of 60 47",
+    "exercises": "ແບບຝຶກຫັດ\nA. ເຕີມຄຳສັບ\nWord bank: tourism • journey • custom • tourist • travel • culture • heritage • destination •\nvisitor • tradition\n1. We planned our ______ to the historic town.\n2. The train ______ took about three hours.\n3. The island is a popular ______ for families.\n4. Each ______ received a map at the station.\n5. A local ______ asked us to sign the visitor book.\n6. Responsible ______ can support local businesses.\n7. We learned about the region’s ______.\n8. Music is an important local ______.\n9. Visitors should respect each ______.\n10. The town protects its cultural ______.\nB. ລຽງຄຳໃຫ້ເປັນປະໂຫຍກ\n1. the guide / local history / explained\n_______________________________________________\n2. visitors / the museum / explored\n_______________________________________________\n3. the family / by train / travelled\n_______________________________________________\n4. because / rain delayed the ferry / they / contacted their host\n_______________________________________________\n5. tourists / local customs / should respect\n_______________________________________________\nC. ແປພາສາລາວເປັນອັງກິດ\n1. ຜູ້ນຳທ່ຽວອະທິບາຍປະເພນີທ້ອງຖິ່ນ.\n_______________________________________________\n2. ນັກທ່ອງທ່ຽວຄວນເຄົາລົບວັດທະນະທຳ.\n_______________________________________________\n3. ຄອບຄົວເດີນທາງໂດຍລົດໄຟ.\n_______________________________________________\n4. ຕະຫຼາດທ້ອງຖິ່ນຂາຍອາຫານພື້ນເມືອງ.\n_______________________________________________\n5. ການເດີນທາງຢ່າງຮັບຜິດຊອບຊ່ວຍຮັກສາມໍລະດົກ.\n_______________________________________________\nIELTS English | Lessons 1-10 of 60 48",
+    "answers": "ຄຳຕອບ\nReading check | Sample answers\n1. The family wanted to learn about a historic town and support local businesses.\n2. They booked accommodation, used a local guide and chose local services.\n3. A transport delay changed their arrival; they contacted their host.\n4. They learned about local culture and supported shops and the local economy.\n5. Responsible travel respects residents, culture and the environment.\n6. The town introduced visitor information and encouraged travel outside the busiest months.\n7. Visitors should keep respecting local customs and choose services that support residents.\nA. Fill in the blanks\n1. travel\n2. journey\n3. destination\n4. tourist\n5. visitor\n6. tourism\n7. culture\n8. tradition\n9. custom\n10. heritage\nB. Put the words in order\n1. The guide explained local history.\n2. Visitors explored the museum.\n3. The family travelled by train.\n4. They contacted their host because rain delayed the ferry.\n5. Tourists should respect local customs.\nC. Translation samples\n1. The guide explained local traditions.\n2. Tourists should respect the culture.\n3. The family travelled by train.\n4. The local market sells traditional food.\n5. Responsible travel helps preserve heritage.\nIELTS English | Lessons 1-10 of 60 49"
+  },
+  {
+    "number": 8,
+    "title": "Protecting Nature",
+    "passage": "A group of students visited the Ban Nong Wetland after unusually heavy rain flooded part of their town. Before the visit, they expected to find a simple area of grass and water. A wildlife officer showed them that a wetland is a complex ecosystem: it stores rainwater, filters some pollutants and provides habitat for many species. The students used field guides to identify birds, insects and plants. They observed the river level and recorded where the soil had been washed away. Near a path, they found plastic bottles and food packaging. The officer explained that plastic could remain in nature for a long time and harm wildlife if animals swallowed it. The students collected rubbish safely and noted how it had reached the wetland. They learned that storms and floods are natural events, but climate change can affect their frequency and intensity. In other seasons, drought and high temperatures could reduce water in the wetland. The students asked whether climate was the only reason for changes in wildlife. The officer described other impacts, including deforestation, pollution and the loss of habitat. Some species had become endangered, while one local frog had not been seen for several years. A nearby farm used chemicals to protect crops, and rain could carry pesticide into the river. Farmers needed to protect their harvest and income, so the officer said that solutions should be developed with them, not imposed without discussion. The class began to understand that conservation involved both scientific evidence and the needs of the people who depended on the land. The officer showed the class a map of the whole watershed, not just the wetland. Water carried soil and chemicals from fields and roads upstream, so a clean-up at one location could not solve every problem. The students understood that environmental planning had to consider how places were connected.\n\nBack at school, the students compared their observations and prepared a report for the district. They included photographs, a map of the rubbish sites and measurements of the riverbank. Their teacher asked them to separate what they had directly observed from what they had learned from books. This made the report more accurate. The students suggested several measures: place bins near the path, organise monthly clean-ups, plant native trees where erosion was worst and provide information about safe chemical use. They also recommended studying the wetland throughout the year, because one visit could not show every seasonal change. The wildlife officer reviewed their suggestions and explained that restoration takes time. Planting trees could help stabilise soil, but the wrong species might damage the ecosystem. A local farming group joined a meeting and shared a different perspective. Farmers were willing to test alternatives if they were affordable and did not reduce the harvest. The district agreed to support a small trial and monitor its impact. Students made posters encouraging residents to reuse containers, recycle where possible and dispose of waste responsibly. Their campaign did not solve every environmental problem, but more people became aware of how daily actions affected the river. The project also helped the students see that biodiversity supports food, clean water and community safety. Protecting nature required contributions from households, schools, businesses and government. Some changes were urgent, while others needed careful planning. At the end of the term, the class returned to the wetland and found fewer bottles near the path. They recorded the difference and decided to continue collecting evidence before recommending further action. The class asked whether it could measure progress over several years. The officer suggested recording the same signs each season, such as water level, plant growth and the number of litter items found. Consistent records would help residents judge whether a conservation measure worked or needed to be changed.",
+    "wordCount": 624,
+    "vocabulary": [
+      {
+        "word": "nature",
+        "meaning": "ທຳມະຊາດ"
+      },
+      {
+        "word": "ecosystem",
+        "meaning": "ລະບົບນິເວດ"
+      },
+      {
+        "word": "species",
+        "meaning": "ຊະນິດພັນ"
+      },
+      {
+        "word": "wildlife",
+        "meaning": "ສັດປ່າ"
+      },
+      {
+        "word": "habitat",
+        "meaning": "ຖິ່ນອາໄສ"
+      },
+      {
+        "word": "forest",
+        "meaning": "ປ່າໄມ້"
+      },
+      {
+        "word": "wetland",
+        "meaning": "ດິນຊຸ່ມ"
+      },
+      {
+        "word": "river",
+        "meaning": "ແມ່ນ້ຳ"
+      },
+      {
+        "word": "ocean",
+        "meaning": "ມະຫາສະໝຸດ"
+      },
+      {
+        "word": "coast",
+        "meaning": "ຊາຍຝັ່ງ"
+      },
+      {
+        "word": "climate",
+        "meaning": "ສະພາບອາກາດ"
+      },
+      {
+        "word": "weather",
+        "meaning": "ດິນຟ້າອາກາດ"
+      },
+      {
+        "word": "temperature",
+        "meaning": "ອຸນຫະພູມ"
+      },
+      {
+        "word": "drought",
+        "meaning": "ໄພແຫ້ງແລ້ງ"
+      },
+      {
+        "word": "flood",
+        "meaning": "ນ້ຳຖ້ວມ"
+      },
+      {
+        "word": "storm",
+        "meaning": "ພາຍຸ"
+      },
+      {
+        "word": "emission",
+        "meaning": "ການປ່ອຍອາຍພິດ"
+      },
+      {
+        "word": "carbon",
+        "meaning": "ຄາບອນ"
+      },
+      {
+        "word": "fuel",
+        "meaning": "ເຊື້ອໄຟ"
+      },
+      {
+        "word": "renewable",
+        "meaning": "ໝູນວຽນໄດ້"
+      },
+      {
+        "word": "solar",
+        "meaning": "ພະລັງງານແສງອາ ທິດ"
+      },
+      {
+        "word": "wind",
+        "meaning": "ລົມ"
+      },
+      {
+        "word": "resource",
+        "meaning": "ຊັບພະຍາກອນ"
+      },
+      {
+        "word": "conserve",
+        "meaning": "ອະນຸລັກ"
+      },
+      {
+        "word": "conservation",
+        "meaning": "ການອະນຸລັກ"
+      },
+      {
+        "word": "biodiversity",
+        "meaning": "ຄວາມຫຼາກຫຼາຍທ າງຊີວະພາບ"
+      },
+      {
+        "word": "extinct",
+        "meaning": "ສູນພັນ"
+      },
+      {
+        "word": "endangered",
+        "meaning": "ໃກ້ສູນພັນ"
+      },
+      {
+        "word": "pollution",
+        "meaning": "ມົນລະພິດ"
+      },
+      {
+        "word": "plastic",
+        "meaning": "ພລາສຕິກ"
+      },
+      {
+        "word": "recycle",
+        "meaning": "ນຳກັບມາໃຊ້"
+      },
+      {
+        "word": "reuse",
+        "meaning": "ໃຊ້ຊ້ຳ"
+      },
+      {
+        "word": "disposal",
+        "meaning": "ການກຳຈັດ"
+      },
+      {
+        "word": "decompose",
+        "meaning": "ຍ່ອຍສະຫຼາຍ"
+      },
+      {
+        "word": "chemical",
+        "meaning": "ສານເຄມີ"
+      },
+      {
+        "word": "pesticide",
+        "meaning": "ຢາຂ້າແມງໄມ້"
+      },
+      {
+        "word": "agriculture",
+        "meaning": "ກະສິກຳ"
+      },
+      {
+        "word": "harvest",
+        "meaning": "ເກັບກ່ຽວ"
+      },
+      {
+        "word": "soil",
+        "meaning": "ດິນ"
+      },
+      {
+        "word": "erosion",
+        "meaning": "ການກັດເຊາະ"
+      },
+      {
+        "word": "plant",
+        "meaning": "ປູກ"
+      },
+      {
+        "word": "restore",
+        "meaning": "ຟື້ນຟູ"
+      },
+      {
+        "word": "damage",
+        "meaning": "ຄວາມເສຍຫາຍ"
+      },
+      {
+        "word": "impact",
+        "meaning": "ຜົນກະທົບ"
+      },
+      {
+        "word": "measure",
+        "meaning": "ມາດຕະການ"
+      },
+      {
+        "word": "policy",
+        "meaning": "ນະໂຍບາຍ"
+      },
+      {
+        "word": "awareness",
+        "meaning": "ຄວາມຕະໜັກຮູ້"
+      },
+      {
+        "word": "contribute",
+        "meaning": "ປະກອບສ່ວນ"
+      },
+      {
+        "word": "urgent",
+        "meaning": "ຮີບດ່ວນ"
+      },
+      {
+        "word": "deforestation",
+        "meaning": "ການຕັດໄມ້ທຳລາ ຍປ່າ"
+      }
+    ],
+    "questions": "ຄຳຖາມຄວາມເຂົ້າໃຈ\nAnswer in complete sentences. Use information from both parts of the reading.\n1. What problem or need led to this project?\n________________________________________________________________________________\n2. What steps did the people take to respond?\n________________________________________________________________________________\n3. What difficulty did they face, and how did they handle it?\n________________________________________________________________________________\n4. Name two benefits described in the passage.\n________________________________________________________________________________\n5. What lesson can another community learn from this experience?\n________________________________________________________________________________\n6. What specific evidence or example supports this lesson?\n________________________________________________________________________________\n7. What should the group do next to continue or improve its work?\n________________________________________________________________________________\nIELTS English | Lessons 1-10 of 60 53",
+    "grammar": "ອະທິບາຍຫຼັກໄວຍາກອນຢ່າງລະອຽດ\nRelative clauses\nwho/which/that ໃຫ້ຂໍ້ມູນເພີ່ມກ່ຽວກັບນາມ. Example: Wetlands are places that store water.\nCause and result\nbecause/because of ບອກເຫດຜົນ; therefore/as a result ບອກຜົນ. because + ປະໂຫຍກ; because of +\nນາມ. Example: Because of heavy rain, the river rose.\nMay / might\nmay ແລະ might ໃຊ້ບອກຄວາມເປັນໄປໄດ້. ຫຼັງຄຳຊ່ວຍໃຊ້ກິລິຍາຮູບພື້ນຖານ. Example: Pollution may harm\nwildlife.\nIELTS English | Lessons 1-10 of 60 54",
+    "exercises": "ແບບຝຶກຫັດ\nA. ເຕີມຄຳສັບ\nWord bank: forest • ecosystem • ocean • wildlife • nature • wetland • coast • species • habitat •\nriver\n1. ______ includes forests, rivers, plants and animals.\n2. A wetland is a natural ______.\n3. Scientists recorded each bird ______.\n4. Plastic can harm ______ living near rivers.\n5. A wetland provides a safe ______ for birds.\n6. The national ______ is home to wild elephants.\n7. The ______ can store rainwater during storms.\n8. The ______ is an important source of drinking water.\n9. The ______ covers most of the planet.\n10. Boats travel near the rocky ______.\nB. ລຽງຄຳໃຫ້ເປັນປະໂຫຍກ\n1. wetlands / wildlife / support\n_______________________________________________\n2. the students / plastic waste / collected\n_______________________________________________\n3. heavy rain / the river / raised\n_______________________________________________\n4. because / habitats are changing / some species / are endangered\n_______________________________________________\n5. the class / the wetland / revisited\n_______________________________________________\nC. ແປພາສາລາວເປັນອັງກິດ\n1. ປ່າໄມ້ເປັນຖິ່ນອາໄສຂອງສັດປ່າຫຼາຍຊະນິດ.\n_______________________________________________\n2. ພວກເຮົາຄວນຫຼຸດຂີ້ເຫຍື້ອພລາສຕິກ.\n_______________________________________________\n3. ດິນຊຸ່ມຊ່ວຍເກັບນ້ຳຝົນ.\n_______________________________________________\n4. ການອະນຸລັກຊ່ວຍປົກປ້ອງຊະນິດພັນ.\n_______________________________________________\n5. ນັກຮຽນປູກຕົ້ນໄມ້ໃກ້ແມ່ນ້ຳ.\n_______________________________________________\nIELTS English | Lessons 1-10 of 60 55",
+    "answers": "ຄຳຕອບ\nReading check | Sample answers\n1. Flooding and environmental damage raised concern about the wetland.\n2. Students observed wildlife, recorded waste and discussed conservation actions.\n3. Pollution, habitat loss and chemical runoff threatened species; the group proposed planting, litter\ncollection and awareness.\n4. Wetlands support wildlife and help protect communities from some floods.\n5. Residents, schools, businesses and government can all protect nature.\n6. Students recorded riverbank erosion, wildlife and litter, then tracked changes on a later visit.\n7. The class should continue seasonal monitoring and work with farmers on affordable conservation\nmeasures.\nA. Fill in the blanks\n1. nature\n2. ecosystem\n3. species\n4. wildlife\n5. habitat\n6. forest\n7. wetland\n8. river\n9. ocean\n10. coast\nB. Put the words in order\n1. Wetlands support wildlife.\n2. The students collected plastic waste.\n3. Heavy rain raised the river.\n4. Some species are endangered because habitats are changing.\n5. The class revisited the wetland.\nC. Translation samples\n1. Forests are habitats for many wildlife species.\n2. We should reduce plastic waste.\n3. Wetlands help store rainwater.\n4. Conservation helps protect species.\n5. Students planted trees near the river.\nIELTS English | Lessons 1-10 of 60 56"
+  },
+  {
+    "number": 9,
+    "title": "Communities and Fairness",
+    "passage": "At a public meeting in the town hall, residents discussed how the local budget should be used. The council had money to renovate an unused building, but it could not fund every idea that people had suggested. Some citizens wanted a youth centre where students could study after school. Others argued that the town should first repair a road used by workers and families. The meeting chair asked everyone to describe the problem they had seen and provide evidence where possible. A teacher explained that many young people had no quiet place to study. A shop owner said the road was damaged and affected deliveries. An older resident added that the proposed building had steps at its entrance, which created a barrier for people with disabilities. A migrant family said that they were often unaware of public services because information was not available in a language they could understand. These comments showed that access was not the same for everyone. One representative described the council’s legal duties and explained how tax income was divided between services. A few residents questioned the figures, so the finance officer presented the budget and answered questions. The discussion became tense when one speaker claimed that young people received too much support. Another citizen disagreed and argued that services should be available to people across generations. The chair reminded the group that disagreement was acceptable, but personal attacks were not. People began to listen more carefully and consider how different experiences shaped their opinions. They recognised that fairness required a plan that included a wider range of citizens. The volunteer group prepared the building plan with cost estimates for the entrance, study room and advice desk. It compared the expense of a lift with a gently sloped path and asked people with disabilities to test the design. Their feedback changed the door position and made the route easier for everyone.\n\nA volunteer group reviewed the suggestions after the meeting. It included young people, parents, older residents, a person who used a wheelchair and representatives from several cultural communities. They surveyed residents and found that support for a youth centre was strong, but people also wanted the building to offer public services. Some families were experiencing poverty and needed information about welfare and employment support. Others wanted a place where different generations could meet. The group compared the likely costs and benefits of each option. A charity offered to donate books and provide volunteers, while a local business offered to help with repairs. The council still needed to decide how much money to spend, so members debated whether a smaller renovation could meet the main needs. They agreed on a compromise: the town would repair the road using a separate transport fund and convert the building into an inclusive community space. It would have a study room, accessible entrance, advice desk and area for public events. The council promised to publish the budget, report progress and review the service after one year. Some residents wanted a larger centre, while others worried that the plan depended too much on volunteers. The group recorded these concerns rather than pretending everyone agreed. The project did not remove discrimination or inequality, but it created an opportunity for citizens to participate in a decision that affected them. Trust improved when officials explained what they could and could not fund. The experience showed that a diverse society can find practical solutions when evidence, equal rights and respectful debate are taken seriously. The volunteers planned to keep asking for feedback so that future services would respond to changing needs. The council appointed a staff member to answer questions and publish updates in plain language. Residents could review the budget online or at the library. The group believed that sharing both successes and delays would help people understand how public decisions were made, even when the final result could not satisfy every request.",
+    "wordCount": 649,
+    "vocabulary": [
+      {
+        "word": "society",
+        "meaning": "ສັງຄົມ"
+      },
+      {
+        "word": "community",
+        "meaning": "ຊຸມຊົນ"
+      },
+      {
+        "word": "citizen",
+        "meaning": "ພົນລະເມືອງ"
+      },
+      {
+        "word": "government",
+        "meaning": "ລັດຖະບານ"
+      },
+      {
+        "word": "authority",
+        "meaning": "ອຳນາດ"
+      },
+      {
+        "word": "election",
+        "meaning": "ການເລືອກຕັ້ງ"
+      },
+      {
+        "word": "vote",
+        "meaning": "ລົງຄະແນນ"
+      },
+      {
+        "word": "representat ive",
+        "meaning": "ຜູ້ແທນ"
+      },
+      {
+        "word": "law",
+        "meaning": "ກົດໝາຍ"
+      },
+      {
+        "word": "legal",
+        "meaning": "ຕາມກົດໝາຍ"
+      },
+      {
+        "word": "right",
+        "meaning": "ສິດ"
+      },
+      {
+        "word": "freedom",
+        "meaning": "ເສລີພາບ"
+      },
+      {
+        "word": "equality",
+        "meaning": "ຄວາມເທົ່າທຽມ"
+      },
+      {
+        "word": "justice",
+        "meaning": "ຄວາມຍຸຕິທຳ"
+      },
+      {
+        "word": "fair",
+        "meaning": "ເປັນທຳ"
+      },
+      {
+        "word": "access",
+        "meaning": "ການເຂົ້າເຖິງ"
+      },
+      {
+        "word": "education",
+        "meaning": "ການສຶກສາ"
+      },
+      {
+        "word": "income",
+        "meaning": "ລາຍຮັບ"
+      },
+      {
+        "word": "poverty",
+        "meaning": "ຄວາມທຸກຍາກ"
+      },
+      {
+        "word": "wealth",
+        "meaning": "ຄວາມຮັ່ງມີ"
+      },
+      {
+        "word": "opportunity",
+        "meaning": "ໂອກາດ"
+      },
+      {
+        "word": "barrier",
+        "meaning": "ອຸປະສັກ"
+      },
+      {
+        "word": "disability",
+        "meaning": "ຄວາມພິການ"
+      },
+      {
+        "word": "diversity",
+        "meaning": "ຄວາມຫຼາກຫຼາຍ"
+      },
+      {
+        "word": "inclusive",
+        "meaning": "ຄອບຄຸມທຸກຄົນ"
+      },
+      {
+        "word": "migrant",
+        "meaning": "ຜູ້ອົບພະຍົບ"
+      },
+      {
+        "word": "refugee",
+        "meaning": "ຜູ້ລີ້ໄພ"
+      },
+      {
+        "word": "minority",
+        "meaning": "ຊົນກຸ່ມນ້ອຍ"
+      },
+      {
+        "word": "majority",
+        "meaning": "ສ່ວນໃຫຍ່"
+      },
+      {
+        "word": "discrimina tion",
+        "meaning": "ການຈຳແນກ"
+      },
+      {
+        "word": "gender",
+        "meaning": "ເພດ"
+      },
+      {
+        "word": "generation",
+        "meaning": "ຮຸ່ນຄົນ"
+      },
+      {
+        "word": "elderly",
+        "meaning": "ຜູ້ສູງອາຍຸ"
+      },
+      {
+        "word": "youth",
+        "meaning": "ໄວໜຸ່ມ"
+      },
+      {
+        "word": "volunteer",
+        "meaning": "ອາສາສະໝັກ"
+      },
+      {
+        "word": "charity",
+        "meaning": "ການກຸສົນ"
+      },
+      {
+        "word": "donate",
+        "meaning": "ບໍລິຈາກ"
+      },
+      {
+        "word": "support",
+        "meaning": "ສະໜັບສະໜູນ"
+      },
+      {
+        "word": "service",
+        "meaning": "ບໍລິການ"
+      },
+      {
+        "word": "welfare",
+        "meaning": "ສະຫວັດດີການ"
+      },
+      {
+        "word": "tax",
+        "meaning": "ພາສີ"
+      },
+      {
+        "word": "budget",
+        "meaning": "ງົບປະມານ"
+      },
+      {
+        "word": "public",
+        "meaning": "ສາທາລະນະ"
+      },
+      {
+        "word": "debate",
+        "meaning": "ການໂຕ້ວາທີ"
+      },
+      {
+        "word": "evidence",
+        "meaning": "ຫຼັກຖານ"
+      },
+      {
+        "word": "claim",
+        "meaning": "ຂໍ້ອ້າງ"
+      },
+      {
+        "word": "perspective",
+        "meaning": "ມຸມມອງ"
+      },
+      {
+        "word": "compromise",
+        "meaning": "ການປະນີປະນອມ"
+      },
+      {
+        "word": "trust",
+        "meaning": "ຄວາມໄວ້ວາງໃຈ"
+      },
+      {
+        "word": "responsible",
+        "meaning": "ຮັບຜິດຊອບ"
+      }
+    ],
+    "questions": "ຄຳຖາມຄວາມເຂົ້າໃຈ\nAnswer in complete sentences. Use information from both parts of the reading.\n1. What problem or need led to this project?\n________________________________________________________________________________\n2. What steps did the people take to respond?\n________________________________________________________________________________\n3. What difficulty did they face, and how did they handle it?\n________________________________________________________________________________\n4. Name two benefits described in the passage.\n________________________________________________________________________________\n5. What lesson can another community learn from this experience?\n________________________________________________________________________________\n6. What specific evidence or example supports this lesson?\n________________________________________________________________________________\n7. What should the group do next to continue or improve its work?\n________________________________________________________________________________\nIELTS English | Lessons 1-10 of 60 60",
+    "grammar": "ອະທິບາຍຫຼັກໄວຍາກອນຢ່າງລະອຽດ\nReported speech\nເມື່ອລາຍງານຄຳເວົ້າອີກຄັ້ງ ກິລິຍາມັກຖອຍເວລາໜຶ່ງຂັ້ນ: “We need help.” → They said that they needed help.\nQuantifiers\nmany ໃຊ້ກັບນາມພະຫູພົດນັບໄດ້; much ໃຊ້ກັບນາມນັບບໍ່ໄດ້; some/any ໃຊ້ໄດ້ທັງສອງຕາມປະໂຫຍກ.\nAlthough / however\nalthough ເຊື່ອມສອງສ່ວນໃນປະໂຫຍກ; however ເຊື່ອມສອງປະໂຫຍກແຍກກັນ. Example: Although people\ndisagreed, they reached a plan. The debate was difficult. However, they listened.\nIELTS English | Lessons 1-10 of 60 61",
+    "exercises": "ແບບຝຶກຫັດ\nA. ເຕີມຄຳສັບ\nWord bank: election • community • law • government • society • vote • legal • citizen •\nauthority • representative\n1. A fair ______ respects every person’s rights.\n2. Our ______ organized a public meeting.\n3. Every ______ can take part in the election.\n4. The ______ provides local services.\n5. The local ______ explained the new plan.\n6. The ______ will take place next month.\n7. Residents can ______ for a local candidate.\n8. An elected ______ spoke for the neighbourhood.\n9. The new ______ protects public access.\n10. This is a ______ requirement for public buildings.\nB. ລຽງຄຳໃຫ້ເປັນປະໂຫຍກ\n1. citizens / the budget / discussed\n_______________________________________________\n2. the council / a public service / funded\n_______________________________________________\n3. the new entrance / accessible / is\n_______________________________________________\n4. although / residents disagreed / they / reached a compromise\n_______________________________________________\n5. the officer / the budget / explained\n_______________________________________________\nC. ແປພາສາລາວເປັນອັງກິດ\n1. ພົນລະເມືອງຄວນມີສິດເຂົ້າເຖິງການສຶກສາ.\n_______________________________________________\n2. ຄວາມເປັນທຳຊ່ວຍສ້າງຄວາມໄວ້ວາງໃຈໃນສັງຄົມ.\n_______________________________________________\n3. ອາສາສະໝັກບໍລິຈາກປຶ້ມໃຫ້ຫ້ອງສະໝຸດ.\n_______________________________________________\n4. ງົບປະມານສາທາລະນະຄວນເປີດເຜີຍ.\n_______________________________________________\n5. ການໂຕ້ວາທີຢ່າງສຸພາບຊ່ວຍຫາຂໍ້ຕົກລົງ.\n_______________________________________________\nIELTS English | Lessons 1-10 of 60 62",
+    "answers": "ຄຳຕອບ\nReading check | Sample answers\n1. Residents disagreed about how to spend public funds and improve youth services.\n2. They shared evidence, asked questions and considered access needs.\n3. The discussion became tense; the chair encouraged respectful listening and compromise.\n4. The town funded a smaller youth space and improved access to an existing facility.\n5. Public participation and transparent decisions can build trust and fairness.\n6. Residents with disabilities and migrant families described barriers not identified in the initial proposal.\n7. The council should publish progress and review the inclusive community space after one year.\nA. Fill in the blanks\n1. society\n2. community\n3. citizen\n4. government\n5. authority\n6. election\n7. vote\n8. representative\n9. law\n10. legal\nB. Put the words in order\n1. Citizens discussed the budget.\n2. The council funded a public service.\n3. The new entrance is accessible.\n4. Although residents disagreed, they reached a compromise.\n5. The officer explained the budget.\nC. Translation samples\n1. Citizens should have the right to access education.\n2. Fairness helps build trust in society.\n3. Volunteers donated books to the library.\n4. The public budget should be transparent.\n5. Respectful debate helps find agreement.\nIELTS English | Lessons 1-10 of 60 63"
+  },
+  {
+    "number": 10,
+    "title": "Energy for the Future",
+    "passage": "The town of Kham had expanded quickly, and its electricity demand was rising. The old power station relied mainly on fossil fuel. During periods of high use, the supply became unreliable, and several neighbourhoods experienced short outages. A council committee invited engineers to explain how electricity was generated and delivered. They described the existing grid, the power lines that transmit electricity and the local distribution system. They also showed how household appliances contributed to consumption. Some people believed that installing solar panels would solve the problem immediately. The engineers explained that no single technology could meet every need. Solar energy was abundant during the day, but the town also needed electricity after sunset. Wind power could help, but wind strength changed over time. Hydropower was already part of the regional supply, although a new dam might affect river communities and wildlife. The committee considered geothermal energy and biomass, but each option required research and investment. Residents asked about cost. Renewable equipment could be expensive to install, but operating costs were often lower after construction. A subsidy might help households and businesses afford improvements. The engineers suggested adding solar panels to public buildings, improving insulation and replacing old lights with efficient ones. They also proposed battery storage to keep some electricity available when solar generation fell. The plan would require an upgraded grid and a system to distribute power safely. Before choosing a target, the council asked experts to estimate emissions from each option, including greenhouse gases from fossil fuel use. The goal was to make a careful transition while protecting affordability and reliability. The engineers also estimated how demand might change as new homes and businesses opened. A system designed only for today could become unreliable within a few years. Their forecast helped the council compare investment schedules and avoid building equipment that was either too small or unnecessarily expensive.\n\nThe council published three possible energy plans and invited residents to compare them. The first plan kept the current system and bought more fuel, which would be simple in the short term but could increase emissions and leave the town dependent on changing prices. The second plan invested quickly in a large renewable project. It could reduce carbon emissions, but the cost was high and the local grid was not ready to connect all the new generation. The third plan combined smaller renewable projects with improvements to the grid, storage and energy efficiency. It took longer but spread costs across several years. Residents discussed how each option would affect households, industry and employment. Workers at the existing plant wanted training before any change to their jobs. The council agreed that a fair transition should provide new skills and opportunities rather than leave workers without support. Engineers tested the first solar panels on a school roof and measured how much electricity they produced. The data helped them choose a suitable panel and identify a problem with shade in the afternoon. A local company repaired the equipment and trained two apprentices. Households received advice on conserving energy and selecting efficient appliances. The council set a target to reduce emissions over ten years and promised to report progress every year. The project still faced challenges: batteries required replacement eventually, and some families could not afford new equipment. Public investment and subsidies could help, but funds had to be balanced against other needs. The town’s plan showed that reliable energy for the future depends on technology, careful planning and public trust. Progress would be gradual, but each improvement could make the supply cleaner, more secure and more affordable. The council planned to review the energy target every year. If measurements showed that the town was falling behind, officials would explain why and propose changes. Residents could then see how much electricity came from each source, what the system cost and whether emissions were declining.",
+    "wordCount": 640,
+    "vocabulary": [
+      {
+        "word": "energy",
+        "meaning": "ພະລັງງານ"
+      },
+      {
+        "word": "electricity",
+        "meaning": "ໄຟຟ້າ"
+      },
+      {
+        "word": "power",
+        "meaning": "ກຳລັງ"
+      },
+      {
+        "word": "generation",
+        "meaning": "ການຜະລິດ"
+      },
+      {
+        "word": "demand",
+        "meaning": "ຄວາມຕ້ອງການ"
+      },
+      {
+        "word": "supply",
+        "meaning": "ການສະໜອງ"
+      },
+      {
+        "word": "consumption",
+        "meaning": "ການຊົມໃຊ້"
+      },
+      {
+        "word": "efficient",
+        "meaning": "ມີປະສິດທິພາບ"
+      },
+      {
+        "word": "efficiency",
+        "meaning": "ປະສິດທິພາບ"
+      },
+      {
+        "word": "renewable",
+        "meaning": "ໝູນວຽນໄດ້"
+      },
+      {
+        "word": "nonrenew able",
+        "meaning": "ໝູນວຽນບໍ່ໄດ້"
+      },
+      {
+        "word": "solar",
+        "meaning": "ແສງອາທິດ"
+      },
+      {
+        "word": "panel",
+        "meaning": "ແຜງ"
+      },
+      {
+        "word": "wind",
+        "meaning": "ລົມ"
+      },
+      {
+        "word": "turbine",
+        "meaning": "ກັງຫັນ"
+      },
+      {
+        "word": "hydropower",
+        "meaning": "ໄຟຟ້າພະລັງນ້ຳ"
+      },
+      {
+        "word": "dam",
+        "meaning": "ເຂື່ອນ"
+      },
+      {
+        "word": "geothermal",
+        "meaning": "ພະລັງງານຄວາມ ຮ້ອນໃຕ້ດິນ"
+      },
+      {
+        "word": "biomass",
+        "meaning": "ຊີວະມວນ"
+      },
+      {
+        "word": "fossil",
+        "meaning": "ຊາກດຶກດຳບັນ"
+      },
+      {
+        "word": "coal",
+        "meaning": "ຖ່ານຫີນ"
+      },
+      {
+        "word": "oil",
+        "meaning": "ນ້ຳມັນ"
+      },
+      {
+        "word": "natural gas",
+        "meaning": "ອາຍແກັສທຳມະຊ າດ"
+      },
+      {
+        "word": "nuclear",
+        "meaning": "ນິວເຄລຍ"
+      },
+      {
+        "word": "reactor",
+        "meaning": "ເຕົາປະຕິກອນ"
+      },
+      {
+        "word": "emission",
+        "meaning": "ການປ່ອຍອາຍ"
+      },
+      {
+        "word": "greenhouse gas",
+        "meaning": "ອາຍແກັສເຮືອນແ ກ້ວ"
+      },
+      {
+        "word": "storage",
+        "meaning": "ການເກັບສຳຮອງ"
+      },
+      {
+        "word": "battery",
+        "meaning": "ແບັດເຕີຣີ"
+      },
+      {
+        "word": "grid",
+        "meaning": "ເຄືອຂ່າຍໄຟຟ້າ"
+      },
+      {
+        "word": "transmit",
+        "meaning": "ສົ່ງຜ່ານ"
+      },
+      {
+        "word": "distribution",
+        "meaning": "ການແຈກຈ່າຍ"
+      },
+      {
+        "word": "outage",
+        "meaning": "ໄຟດັບ"
+      },
+      {
+        "word": "reliable",
+        "meaning": "ໜ້າເຊື່ອຖື"
+      },
+      {
+        "word": "affordable",
+        "meaning": "ລາຄາຈັບຕ້ອງໄດ້"
+      },
+      {
+        "word": "invest",
+        "meaning": "ລົງທຶນ"
+      },
+      {
+        "word": "investment",
+        "meaning": "ການລົງທຶນ"
+      },
+      {
+        "word": "cost",
+        "meaning": "ຄ່າໃຊ້ຈ່າຍ"
+      },
+      {
+        "word": "subsidy",
+        "meaning": "ເງິນອຸດໜູນ"
+      },
+      {
+        "word": "industry",
+        "meaning": "ອຸດສາຫະກຳ"
+      },
+      {
+        "word": "household",
+        "meaning": "ຄົວເຮືອນ"
+      },
+      {
+        "word": "appliance",
+        "meaning": "ເຄື່ອງໃຊ້ໄຟຟ້າ"
+      },
+      {
+        "word": "insulate",
+        "meaning": "ຫຸ້ມສນວນ"
+      },
+      {
+        "word": "conserve",
+        "meaning": "ປະຢັດ"
+      },
+      {
+        "word": "transition",
+        "meaning": "ການຫັນປ່ຽນ"
+      },
+      {
+        "word": "target",
+        "meaning": "ເປົ້າໝາຍ"
+      },
+      {
+        "word": "innovation",
+        "meaning": "ນະວັດຕະກຳ"
+      },
+      {
+        "word": "technology",
+        "meaning": "ເຕັກໂນໂລຊີ"
+      },
+      {
+        "word": "solution",
+        "meaning": "ວິທີແກ້ໄຂ"
+      },
+      {
+        "word": "future",
+        "meaning": "ອະນາຄົດ"
+      }
+    ],
+    "questions": "ຄຳຖາມຄວາມເຂົ້າໃຈ\nAnswer in complete sentences. Use information from both parts of the reading.\n1. What problem or need led to this project?\n________________________________________________________________________________\n2. What steps did the people take to respond?\n________________________________________________________________________________\n3. What difficulty did they face, and how did they handle it?\n________________________________________________________________________________\n4. Name two benefits described in the passage.\n________________________________________________________________________________\n5. What lesson can another community learn from this experience?\n________________________________________________________________________________\n6. What specific evidence or example supports this lesson?\n________________________________________________________________________________\n7. What should the group do next to continue or improve its work?\n________________________________________________________________________________\nIELTS English | Lessons 1-10 of 60 67",
+    "grammar": "ອະທິບາຍຫຼັກໄວຍາກອນຢ່າງລະອຽດ\nPassive voice\nbe + past participle ໃຊ້ເມື່ອເນັ້ນສິ່ງທີ່ຖືກກະທຳ. Example: Solar panels were installed on public\nbuildings.\nFuture forms\nwill + base verb ບອກການຄາດຄະເນ/ຕັດສິນໃຈ; be going to + base verb ບອກແຜນທີ່ຕັ້ງໃຈໄວ້. Example:\nThe town will need more storage.\nAlthough / despite\nalthough + ປະໂຫຍກມີປະທານແລະກິລິຍາ; despite + ນາມ ຫຼື verb-ing. Example: Although costs are\nhigh, the town will invest. / Despite high costs, the town will invest.\nIELTS English | Lessons 1-10 of 60 68",
+    "exercises": "ແບບຝຶກຫັດ\nA. ເຕີມຄຳສັບ\nWord bank: supply • electricity • efficiency • generation • energy • consumption • renewable •\npower • demand • efficient\n1. The school reduced its use of ______ this year.\n2. The town uses ______ to power streetlights.\n3. The new station can provide more ______.\n4. Electricity ______ rose during the summer.\n5. Electricity ______ rises during cold weather.\n6. A steady ______ is important for hospitals.\n7. The household reduced its energy ______.\n8. An ______ appliance uses less electricity.\n9. Improving ______ can reduce bills.\n10. Solar power is a ______ source of energy.\nB. ລຽງຄຳໃຫ້ເປັນປະໂຫຍກ\n1. solar panels / electricity / generate\n_______________________________________________\n2. the town / its energy grid / improved\n_______________________________________________\n3. batteries / power / store\n_______________________________________________\n4. although / costs are high / the council / will invest\n_______________________________________________\n5. households / energy / conserve\n_______________________________________________\nC. ແປພາສາລາວເປັນອັງກິດ\n1. ແຜງແສງອາທິດຜະລິດໄຟຟ້າຈາກພະລັງງານໝູນວຽນ.\n_______________________________________________\n2. ຄົວເຮືອນສາມາດປະຢັດພະລັງງານໄດ້.\n_______________________________________________\n3. ແບັດເຕີຣີເກັບສຳຮອງໄຟຟ້າ.\n_______________________________________________\n4. ເມືອງລົງທຶນໃນເຄືອຂ່າຍໄຟຟ້າ.\n_______________________________________________\n5. ພວກເຮົາຄວນຫຼຸດການປ່ອຍອາຍເຮືອນແກ້ວ.\n_______________________________________________\nIELTS English | Lessons 1-10 of 60 69",
+    "answers": "ຄຳຕອບ\nReading check | Sample answers\n1. The town needed a more reliable electricity supply as demand increased.\n2. Engineers proposed solar and wind, storage batteries and grid improvements.\n3. Residents worried about cost and community effects; experts discussed funding, impacts and a gradual\ntransition.\n4. A mix of energy sources could make supply more secure and affordable.\n5. Long-term energy planning needs investment, reliable technology and public discussion.\n6. Engineers forecast future demand and tested solar panels, finding that afternoon shade reduced output.\n7. The council should review targets yearly and expand reliable solutions as evidence and funding allow.\nA. Fill in the blanks\n1. energy\n2. electricity\n3. power\n4. generation\n5. demand\n6. supply\n7. consumption\n8. efficient\n9. efficiency\n10. renewable\nB. Put the words in order\n1. Solar panels generate electricity.\n2. The town improved its energy grid.\n3. Batteries store power.\n4. Although costs are high, the council will invest.\n5. Households conserve energy.\nC. Translation samples\n1. Solar panels generate electricity from renewable energy.\n2. Households can conserve energy.\n3. Batteries store electricity.\n4. The town invested in the electricity grid.\n5. We should reduce greenhouse gas emissions.\nIELTS English | Lessons 1-10 of 60 70"
+  }
+]
